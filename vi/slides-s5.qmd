@@ -302,6 +302,8 @@ Biến 'cân bằng dịch tích lũy' qua năm quyết định:
 :::
 
 ::: {.notes}
+5 quyết định để thiết kế 1 mục CRF cho biến “cân bằng dịch tích lũy”
+
 Ví dụ minh họa (3 phút): biến phơi nhiễm của FLUID-ICU qua năm quyết định.
 
 Cái gì: tổng dịch vào trừ tổng dịch ra. Khi nào: từ lúc vào ICU đến hết ngày 3. Đơn vị: ml/kg cân nặng lúc vào. Dạng: số có dấu +/-. Thiếu: ô 'không ghi nhận'.
@@ -353,10 +355,6 @@ Viết phiếu trước người bệnh đầu tiên, rồi thử trên năm ng�
 :::
 
 ::: {.notes}
-Đọc tên năm thẻ, mỗi thẻ một ví dụ.
-
-Lỗi thường gặp: sửa phiếu khi đã bắt đầu thu thập dữ liệu sẽ tạo ra hai bộ dữ liệu khác nhau.
-
 Hỏi: quy tắc nào hay bị vi phạm nhất ở khoa anh chị? Kỳ vọng: phiếu quá dài, không có đơn vị, toàn chữ tự do.
 :::
 
@@ -446,6 +444,7 @@ Hai con đường an toàn từ người bệnh đến một cơ sở dữ liệ
 ::: {.neu-card .plain style="--c:#0B376C"}
 [Thu thập dữ liệu điện tử (EDC)]{.neu-card-title}
 
+- EDC = electronic data collection
 - Phiếu trên máy tính bảng hoặc máy tính
 - Ví dụ REDCap hoặc KoBoToolbox
 - Kiểm tra khoảng giá trị, logic, trường bắt buộc ngay khi nhập
@@ -464,7 +463,9 @@ Hai con đường an toàn từ người bệnh đến một cơ sở dữ liệ
 :::
 
 ::: {.notes}
-Hai đường an toàn: phiếu giấy nhập liệu hai lần, hoặc thu thập dữ liệu điện tử (REDCap, KoBoToolbox) có kiểm tra ngay khi nhập.
+Nếu thấy lệch cần phải check lại phiếu giấy để xem cái nào đúng.
+
+Hai đường an toàn: phiếu giấy nhập liệu hai lần, hoặc thu thập dữ liệu điện tử (electronic data collection, EDC: REDCap, KoBoToolbox) có kiểm tra ngay khi nhập.
 
 Cơ sở dữ liệu chỉ giữ mã nghiên cứu, không bao giờ có tên, và lưu vết mọi thay đổi.
 

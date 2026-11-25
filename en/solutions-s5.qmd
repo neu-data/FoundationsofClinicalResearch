@@ -187,7 +187,7 @@ In a trial, age, SOFA and lactate are the key baseline variables for Table 1 (se
 
 | Question | Model answer |
 |---|---|
-| Paper CRF with double data entry, or electronic data capture? | Electronic data capture (REDCap), with range and logic checks at entry |
+| Paper CRF with double data entry, or electronic data collection (EDC)? | Electronic data collection (REDCap), with range and logic checks at entry |
 | Coded study IDs? Where is the linking log kept, and who can open it? | Yes. The linking log is a separate, locked file. Only the principal investigator and the data manager can open it. |
 | Validation rules at entry (two examples from your data dictionary) | Age 18 to 110 years. fb_d5 between -100 and 300 ml/kg. |
 | Audit trail / cleaning log: who records changes? | REDCap records every change. The data manager keeps the cleaning log. |

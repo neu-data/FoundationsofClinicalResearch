@@ -133,6 +133,8 @@ Today's vocabulary. Each word comes with a picture or an example
 Bias = systematic error. In Vietnamese use 'sai lệch' or 'độ chệch', to tell it apart from 'sai số' (error in general).
 
 Timing: 1 minute.
+
+Key message: judging bias matters far more than looking at the size of the effect.
 :::
 
 ## 4.1  Bias, confounding and causation
@@ -165,9 +167,13 @@ Timing: 30 seconds.
 :::
 
 ::: {.notes}
-Left: on target and tight, the goal. Middle: centred on the truth but scattered. That is random error, and a larger sample tightens it. Right: tight but off target. That is bias, and a larger sample does not move it.
+The centre is the target (the parameter) we want to estimate, e.g. the average height of a population.
 
-A narrow CI says nothing about bias.
+Left: on target and tight, the goal.
+
+Middle: centred on the truth but scattered. That is random error, and a larger sample tightens it.
+
+Right: tight but off target. That is bias, and a larger sample does not move it.
 
 Timing: 2 minutes.
 :::
@@ -184,6 +190,8 @@ Timing: 2 minutes.
 :::
 
 ::: {.notes}
+Bias is systematic error. Now we look at the types of bias. The first is selection bias.
+
 Truth: 14 of 24 (58.3%) are severely ill. Our sample: 3 of 12 (25%) are severely ill. The filter removed the sickest patients, so the sample is systematically different: selection bias.
 
 Timing: 2.5 minutes.
@@ -226,7 +234,9 @@ Three common types
 ::: {.notes}
 Three common types. There are others, but all come from measuring the exposure or the outcome differently, or wrongly, between groups.
 
-Recall bias: fix it by checking the information against a more objective source if possible, in this case the medical record.
+Recall bias (we met it with case-control studies in the last session): fix it by checking the information against a more objective source if possible, in this case the medical record.
+
+Observer bias: we also met it in the last session, with blinding in RCTs.
 
 Measurement bias in our question: urine output under-recorded on night shifts makes the balance look more positive than it is.
 
@@ -245,6 +255,8 @@ Timing: 2.5 minutes.
 :::
 
 ::: {.notes}
+The next source of bias: confounding.
+
 Confounding is another source of bias: a third factor mixes into the comparison. Here it is severity, so it is called confounding by indication.
 
 Point to each arrow. Severity leads to more fluid and also to death, so fluid and death look linked even if fluid does no harm. A confounder is linked to the exposure, causes the outcome and is not on the pathway between them.
@@ -264,6 +276,8 @@ Timing: 3.5 minutes.
 :::
 
 ::: {.notes}
+An example that shows confounding.
+
 Hypothetical numbers. Crude RR 2.33. Within each severity level RR 1.0. 80 of 100 high-fluid patients were severe, but only 20 of 100 low-fluid.
 
 Check aloud: 2 + 40 = 42 deaths, 8 + 10 = 18.
@@ -285,6 +299,8 @@ Timing: 3.5 minutes.
 :::
 
 ::: {.notes}
+Confounding vs effect modification.
+
 Left: within each severity stratum the RR is 1.00, but the crude RR is 2.33. Severity confounds, so adjust for it.
 
 Right: RR 1.00 without ARDS and 0.60 with ARDS. The size of the effect differs between subgroups. That is effect modification: report each subgroup.
@@ -332,9 +348,9 @@ Stress this: preventing bias in the design is the most important step. The analy
 
 The first two cards are for trials. The third is what observational studies have, since they cannot randomise. Trials can also restrict (eligibility criteria) and adjust.
 
-Restriction: include only one level of a confounder. If everyone has septic shock, shock vs no shock cannot differ between the groups, so it cannot confound. It removes only that one factor: severity within septic shock (e.g. SOFA) can still differ and still confound, and needs matching or adjustment. Matching: pair patients with the same values of the confounders. Adjustment: statistical methods in the analysis. All three work only for confounders that are known and measured.
+Restriction: include only one level of a confounder. If everyone has septic shock, shock vs no shock cannot differ between the groups, so it cannot confound. It removes only that one factor: severity within septic shock (e.g. SOFA) can still differ and still confound, and needs matching or adjustment.
 
-Weighting methods such as inverse probability weighting share the idea of matching: make the groups comparable on measured confounders. Hyun used restriction and propensity score matching.
+Matching: pair patients with the same values of the confounders. Adjustment: statistical methods in the analysis. All three work only for confounders that are known and measured (more on the next slide).
 
 Timing: 2 minutes.
 :::

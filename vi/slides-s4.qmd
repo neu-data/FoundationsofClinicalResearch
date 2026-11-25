@@ -133,6 +133,8 @@ Từ vựng hôm nay. Mỗi từ đi kèm một hình hoặc một ví dụ
 Bias = sai lệch/ độ chệch. To differentiate it with “sai số (error)”
 
 Thời gian: 1 phút.
+
+Thông điệp chính: đánh giá sai lệch quan trọng hơn rất nhiều so với việc xem xét độ lớn
 :::
 
 ## 4.1  Sai lệch, yếu tố nhiễu và nhân quả
@@ -165,9 +167,13 @@ Thời gian: 30 giây.
 :::
 
 ::: {.notes}
-Trái: trúng đích và tập trung, đó là mục tiêu. Giữa: quanh giá trị thật nhưng phân tán. Đó là sai số ngẫu nhiên, và tăng cỡ mẫu làm nó tập trung hơn. Phải: tập trung nhưng lệch đích. Đó là sai lệch, và tăng cỡ mẫu không kéo nó về đích.
+Trung tâm là đích (thông số) mà chúng ta muốn ước tính: ví dụ như chiều cao của quần thể.
 
-KTC hẹp không nói gì về sai lệch.
+Trái: trúng đích và tập trung, đó là mục tiêu.
+
+Giữa: quanh giá trị thật nhưng phân tán. Đó là sai số ngẫu nhiên, và tăng cỡ mẫu làm nó tập trung hơn.
+
+Phải: tập trung nhưng lệch đích. Đó là sai lệch, và tăng cỡ mẫu không kéo nó về đích.
 
 Thời gian: 2 phút.
 :::
@@ -184,6 +190,8 @@ Thời gian: 2 phút.
 :::
 
 ::: {.notes}
+Sai lệch chính là sai số hệ thống. Giờ chúng ta đi sâu vào các loại sai lệch. Loại sai lệch đầu tiên là sai lệch chọn lựa (selection bias)
+
 Truth: 14/24 (58.3%) having serious condition. Our sample: 3/12 (25%) having serious condition -\> systematic bias.
 
 Thời gian: 2.5 phút.
@@ -226,9 +234,11 @@ Ba loại thường gặp
 ::: {.notes}
 Ba loại thường gặp. Còn các loại khác, nhưng đều do đo phơi nhiễm hoặc kết cục khác nhau, hoặc sai, giữa các nhóm.
 
-Recall bias: fix it by verifying information using a more objective information source if possible. In this case, medical record.
+Recall bias (chúng ta đã gặp nó khi học về nghiên cứu bệnh chứng ở buổi trước): fix it by verifying information using a more objective information source if possible. In this case, medical record.
 
-Sai lệch đo lường trong câu hỏi của mình: ghi thiếu nước tiểu ở ca đêm làm cân bằng dịch dương hơn thực tế.
+Sai lệch người quan sát (observer bias): chúng ta cũng đã được nghe về cái này ở buổi trước khi nói về việc làm mù trong RCT.
+
+Sai lệch đo lường (measurement bias) trong câu hỏi của mình: ghi thiếu nước tiểu ở ca đêm làm cân bằng dịch dương hơn thực tế.
 
 Thời gian: 2.5 phút.
 :::
@@ -245,6 +255,8 @@ Thời gian: 2.5 phút.
 :::
 
 ::: {.notes}
+Một nguồn sai lệch tiếp theo: nhiễu: confounding
+
 Nhiễu là một nguồn sai lệch khác: một yếu tố thứ ba xen vào phép so sánh. Ở đây là mức độ nặng, nên gọi là nhiễu do chỉ định.
 
 Chỉ từng mũi tên. Bệnh nặng dẫn tới truyền nhiều dịch hơn và cũng dẫn tới tử vong, nên dịch và tử vong trông như có liên quan dù dịch không gây hại. Yếu tố nhiễu liên quan với phơi nhiễm, gây ra kết cục và không nằm trên đường nhân quả giữa hai yếu tố đó.
@@ -264,6 +276,8 @@ Thời gian: 3.5 phút.
 :::
 
 ::: {.notes}
+Ví dụ minh chứng về yếu tố nhiễu.
+
 Số liệu giả định. RR thô 2.33. Trong từng mức độ nặng RR 1.0. 80/100 người nhiều dịch là ca nặng, nhưng chỉ 20/100 người ít dịch.
 
 Đọc to: 2 + 40 = 42 ca tử vong, 8 + 10 = 18.
@@ -285,6 +299,8 @@ Thời gian: 3.5 phút.
 :::
 
 ::: {.notes}
+Confounding vs effect modification
+
 Trái: trong từng tầng mức độ nặng, RR là 1.00, nhưng RR thô là 2.33. Mức độ nặng gây nhiễu, nên cần hiệu chỉnh.
 
 Phải: RR 1.00 khi không có ARDS và 0.60 khi có ARDS. Độ lớn tác động khác nhau giữa các phân nhóm. Đó là thay đổi tác động: báo cáo từng phân nhóm.
@@ -332,9 +348,9 @@ Nhấn mạnh: phòng sai lệch ngay từ thiết kế là bước quan trọng
 
 Hai thẻ đầu dành cho thử nghiệm. Thẻ thứ ba là cách của nghiên cứu quan sát, vì không phân nhóm ngẫu nhiên được. Thử nghiệm cũng có thể giới hạn (tiêu chuẩn chọn) và hiệu chỉnh.
 
-Giới hạn: chỉ chọn một mức của yếu tố nhiễu. Nếu mọi người đều sốc nhiễm khuẩn, có sốc hay không thì không thể khác giữa hai nhóm, nên không gây nhiễu được. Cách này chỉ loại được đúng yếu tố đó: mức độ nặng trong nhóm sốc nhiễm khuẩn (vd. SOFA) vẫn có thể khác và vẫn gây nhiễu, nên cần ghép cặp hoặc hiệu chỉnh. Ghép cặp: ghép người bệnh có cùng giá trị các yếu tố nhiễu. Hiệu chỉnh: các phương pháp thống kê trong phân tích. Cả ba chỉ dùng được với yếu tố nhiễu đã biết và đã đo.
+Giới hạn: chỉ chọn một mức của yếu tố nhiễu. Nếu mọi người đều sốc nhiễm khuẩn, có sốc hay không thì không thể khác giữa hai nhóm, nên không gây nhiễu được. Cách này chỉ loại được đúng yếu tố đó: mức độ nặng trong nhóm sốc nhiễm khuẩn (vd. SOFA) vẫn có thể khác và vẫn gây nhiễu, nên cần ghép cặp hoặc hiệu chỉnh.
 
-Các phương pháp trọng số như trọng số nghịch đảo xác suất (IPW) có cùng ý tưởng với ghép cặp: làm cho các nhóm so sánh được về các yếu tố nhiễu đã đo. Hyun dùng giới hạn và ghép cặp theo điểm xu hướng.
+Ghép cặp: ghép người bệnh có cùng giá trị các yếu tố nhiễu. Hiệu chỉnh: các phương pháp thống kê trong phân tích. Cả ba chỉ dùng được với yếu tố nhiễu đã biết và đã đo (cụ thể hơn ở slide sau).
 
 Thời gian: 2 phút.
 :::

@@ -302,6 +302,8 @@ The variable 'cumulative fluid balance' in five decisions:
 :::
 
 ::: {.notes}
+Five decisions to design one CRF item for the variable 'cumulative fluid balance'.
+
 Worked example (3 minutes): the FLUID-ICU exposure in five decisions.
 
 What: all fluid in minus all fluid out. When: ICU admission to end of day 3. Unit: ml/kg of admission weight. Format: a signed number. Missing: a 'not recorded' box.
@@ -353,10 +355,6 @@ Write the form before the first patient, then test it on five patients.
 :::
 
 ::: {.notes}
-Read the five card titles with one example each.
-
-Common mistake: changing the form after data collection has started gives two different datasets.
-
 Ask: which rule is most often broken in your unit? Expected: too long, no units, free text.
 :::
 
@@ -444,7 +442,7 @@ Two safe routes from the patient to one secure database.
 - Mismatches are fixed from the paper form
 :::
 ::: {.neu-card .plain style="--c:#0B376C"}
-[Electronic data capture (EDC)]{.neu-card-title}
+[Electronic data collection (EDC)]{.neu-card-title}
 
 - Form on a tablet or computer
 - For example REDCap or KoBoToolbox
@@ -464,7 +462,9 @@ Two safe routes from the patient to one secure database.
 :::
 
 ::: {.notes}
-Two safe routes: paper with double data entry, or electronic data capture (REDCap, KoBoToolbox) with checks at entry.
+If the two entries differ, check the paper form to see which is right.
+
+Two safe routes: paper with double data entry, or electronic data collection (EDC: REDCap, KoBoToolbox) with checks at entry.
 
 The database holds study codes, never names, and keeps an audit trail.
 
@@ -1413,7 +1413,7 @@ Modelled on the running example (a restrictive fluids trial).
 ::: {.neu-card .plain style="--c:#0070C0"}
 [Data management]{.neu-card-title}
 
-- Electronic capture (EDC) or double entry
+- Electronic data collection (EDC) or double entry
 - Coded IDs and an audit trail
 - Backups and a data-sharing statement
 :::
