@@ -154,7 +154,7 @@ Mọi nội dung ở đây trở thành một đoạn trong Phần 4 đề cươ
 ```
 
 ::: {.neu-takeaway}
-**THÔNG ĐIỆP CHÍNH** Bốn phần đề cương của bạn chính là khung của một đề cương chi tiết.
+**THÔNG ĐIỆP CHÍNH** Đề cương nghiên cứu của bạn là một đề cương chi tiết rút gọn: bốn phần của nó là khung của đề cương đầy đủ.
 :::
 
 ::: {.notes}
@@ -165,6 +165,8 @@ Hình là một ngôi nhà. Mái là đề cương chi tiết, bốn cột là b
 SPIRIT 2025 (Standard Protocol Items: Recommendations for Interventional Trials) là bảng kiểm cho đề cương thử nghiệm. Bài 1 đăng ký đề cương và kế hoạch phân tích thống kê (SAP) trước người bệnh đầu tiên (NCT04947904).
 
 Thăm dò: phần nào trong đề cương của bạn yếu nhất? Kỳ vọng: cỡ mẫu hoặc kế hoạch phân tích.
+
+Nói rõ: đề cương nghiên cứu học viên đang viết là một đề cương chi tiết rút gọn. Đề cương chi tiết đầy đủ bổ sung các chi tiết vận hành (mẫu đề cương chi tiết).
 :::
 
 ## Hai bộ nguyên tắc: Helsinki và Thực hành tốt thử nghiệm lâm sàng
@@ -179,6 +181,8 @@ Thăm dò: phần nào trong đề cương của bạn yếu nhất? Kỳ vọng
 :::
 
 ::: {.notes}
+“The Declaration of Helsinki (DoH) is the World Medical Association’s (WMA) best-known policy statement. The first version was adopted in 1964 and has been amended seven times since, most recently at the General Assembly in October 2024.”
+
 Hai khung, mỗi khung sáu nguyên tắc, mỗi nguyên tắc một biểu tượng.
 
 Bên trái, Tuyên bố Helsinki (Hiệp hội Y khoa Thế giới, 2024): người tham gia đặt trên mục tiêu tạo tri thức mới. Phê duyệt đạo đức, đồng ý tự nguyện, quyền riêng tư, đăng ký, công bố mọi kết quả.
@@ -516,6 +520,8 @@ Mọi bản nháp phần Kết quả cần có câu công khai sử dụng AI.
 :::
 
 ::: {.notes}
+Fabrication, falsification, and plagiarism (FFP)
+
 Ba khung, mỗi khung một hình nhỏ.
 
 Bịa đặt: giá trị thật (45) và giá trị bịa ra (dấu hỏi đỏ), điền vào bằng bút.
@@ -650,6 +656,8 @@ Hỏi: phiếu đồng ý hôm nay phải ghi gì để mai bạn được chia 
 :::
 
 ::: {.notes}
+AI bịa tài liệu: lấy ví dụ trên nhóm facebook liêm chính khoa học (hỏi xem có anh chị nào ở nhóm đấy không). Có rất nhiều trường hợp được đăng lên là tác giả Việt Nam nộp bài báo đã được xuất bản nhưng có đa số tài liệu tham khảo là ma không có thật.
+
 Hai khung: được phép nhưng cẩn trọng (dấu tích xanh) và không bao giờ (dấu nhân đỏ). Chú thích dưới cùng nêu nguồn.
 
 Khuyến nghị ICMJE: công cụ AI không thể là tác giả. Tác giả công khai việc dùng AI, trong thư gửi tạp chí và trong bài (Lời cảm ơn nếu hỗ trợ viết, Phương pháp nếu dùng cho dữ liệu), và vẫn chịu trách nhiệm về nội dung. Người bình duyệt không được tải bản thảo lên công cụ không bảo đảm được tính bảo mật.
@@ -729,6 +737,54 @@ Tình huống (20:25-20:30). Tình huống: s7\_exercises\_VN Phần A.
 Thời gian: trong 5 phút của phần tình huống.
 :::
 
+## Kế hoạch công bố của bạn: bốn quyết định
+
+::: {.neu-intro}
+Phần 4 của đề cương kết thúc bằng kế hoạch công bố. Buổi 8 sẽ học kỹ từng điểm.
+:::
+
+:::: {.neu-cards style="--n:4"}
+::: {.neu-card .plain style="--c:#0D7377"}
+[Tạp chí mục tiêu]{.neu-card-title}
+
+- Phù hợp với câu hỏi của bạn
+- Có trong MEDLINE, không phải tạp chí săn mồi
+- Một lựa chọn chính và một dự phòng
+:::
+::: {.neu-card .plain style="--c:#0B376C"}
+[Hướng dẫn báo cáo]{.neu-card-title}
+
+- Thử nghiệm: CONSORT
+- Thuần tập, bệnh–chứng, cắt ngang: STROBE
+- Độ chính xác chẩn đoán: STARD
+:::
+::: {.neu-card .plain style="--c:#5FA39B"}
+[Tác giả]{.neu-card-title}
+
+- Ai đáp ứng tiêu chí ICMJE (7.2)
+- Ai làm gì (vai trò CRediT)
+:::
+::: {.neu-card .plain style="--c:#0070C0"}
+[Ở đâu và khi nào]{.neu-card-title}
+
+- Tóm tắt hội nghị trước?
+- Thời điểm dự kiến nộp bài
+- Tuyên bố chia sẻ dữ liệu
+:::
+::::
+
+::: {.neu-takeaway}
+**THÔNG ĐIỆP CHÍNH** Nêu tạp chí, hướng dẫn báo cáo, tác giả và thời gian trước khi nghiên cứu bắt đầu.
+:::
+
+::: {.notes}
+Đủ để hoàn thành Phần 4 của đề cương và slide về công bố trong phần trình bày. Buổi 8 dạy đầy đủ về tạp chí, nộp bài và bình duyệt.
+
+Ví dụ xuyên suốt (FLUID-ICU, nghiên cứu thuần tập): STROBE. Tạp chí: một tạp chí hồi sức cấp cứu có trong MEDLINE, kèm một dự phòng. Tác giả: nhóm ICU đáp ứng tiêu chí ICMJE, ghi rõ vai trò. Trước tiên gửi tóm tắt ở một hội nghị hồi sức trong nước, rồi nộp bài trong vòng 6 tháng sau người bệnh cuối cùng.
+
+Thời gian: 3 phút.
+:::
+
 ## Xây dựng đề cương 7: đạo đức, đăng ký, khả thi, kế hoạch công bố
 
 ::: {.neu-banner style="--c:#055F56"}
@@ -739,7 +795,6 @@ XÂY DỰNG ĐỀ CƯƠNG · 15 phút
 ::: {.column width="60%"}
 ::: {.neu-activity-steps style="--c:#055F56"}
 - Phần 4 của đề cương: đạo đức, đăng ký, tính khả thi và kế hoạch công bố (phiếu bài tập, Phần B)
-- Giảng viên trình bày trước từng khối cho ví dụ xuyên suốt
 :::
 :::
 ::: {.column width="40%"}

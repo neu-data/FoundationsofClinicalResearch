@@ -154,7 +154,7 @@ Protocol = the full written plan of a study. Checklist for trial protocols: SPIR
 ```
 
 ::: {.neu-takeaway}
-**KEY MESSAGE** Your four proposal parts are the skeleton of a protocol.
+**KEY MESSAGE** Your research proposal is a simplified protocol: its four parts are the skeleton of a full one.
 :::
 
 ::: {.notes}
@@ -165,6 +165,8 @@ Walk the pillars: who and what (title page), why (Part 1), how (Parts 2-3), prot
 SPIRIT 2025 (Standard Protocol Items: Recommendations for Interventional Trials) is the checklist for trial protocols. Paper 1 registered its protocol and statistical analysis plan (SAP) before the first patient (NCT04947904).
 
 Poll: which part of your proposal is weakest? Expected: sample size or analysis plan.
+
+Say it plainly: the proposal you have been writing is a simplified protocol. A full protocol adds the operational detail (the study protocol template).
 :::
 
 ## Two rule books: Helsinki and Good Clinical Practice
@@ -179,6 +181,8 @@ Poll: which part of your proposal is weakest? Expected: sample size or analysis 
 :::
 
 ::: {.notes}
+“The Declaration of Helsinki (DoH) is the World Medical Association’s (WMA) best-known policy statement. The first version was adopted in 1964 and has been amended seven times since, most recently at the General Assembly in October 2024.”
+
 Two panels, six principles each, one icon per principle.
 
 Left, the Declaration of Helsinki (World Medical Association, 2024): the participant comes before new knowledge. Ethics approval, free consent, privacy, registration, publish all results.
@@ -516,6 +520,8 @@ Every Results draft needs the AI-use statement.
 :::
 
 ::: {.notes}
+Fabrication, falsification and plagiarism (FFP)
+
 Three panels, each with a small picture.
 
 Fabrication: real values (45) and invented ones (red question marks), written in with a pencil.
@@ -650,6 +656,8 @@ Ask: what must your consent form say today so you can share tomorrow?
 :::
 
 ::: {.notes}
+AI-invented references: give an example from the Facebook group on research integrity (ask whether anyone is in that group). Many posts there show Vietnamese authors whose published papers have mostly fake references that do not exist.
+
 Two panels: allowed with care (green ticks) and never (red crosses). The footnote names the sources.
 
 ICMJE Recommendations: AI tools cannot be authors. Authors disclose their use, in the cover letter and in the paper (Acknowledgements for writing help, Methods for data work), and remain responsible for the content. Reviewers must not upload a manuscript to a tool that cannot keep it confidential.
@@ -729,6 +737,54 @@ All six answers: s7\_solutions Part A. Scenario 4 has two parts. The author stay
 Timing: within the 5 minutes of the scenarios.
 :::
 
+## Your publication plan: four decisions
+
+::: {.neu-intro}
+Proposal Part 4 ends with a publication plan. Session 8 covers each point in depth.
+:::
+
+:::: {.neu-cards style="--n:4"}
+::: {.neu-card .plain style="--c:#0D7377"}
+[Target journal]{.neu-card-title}
+
+- In scope for your question
+- Indexed in MEDLINE, not predatory
+- A first choice and a back-up
+:::
+::: {.neu-card .plain style="--c:#0B376C"}
+[Reporting guideline]{.neu-card-title}
+
+- Trial: CONSORT
+- Cohort, case-control, cross-sectional: STROBE
+- Diagnostic accuracy: STARD
+:::
+::: {.neu-card .plain style="--c:#5FA39B"}
+[Authors]{.neu-card-title}
+
+- Who meets the ICMJE criteria (7.2)
+- Who does what (CRediT roles)
+:::
+::: {.neu-card .plain style="--c:#0070C0"}
+[Where and when]{.neu-card-title}
+
+- A conference abstract first?
+- Target date for submission
+- Data-sharing statement
+:::
+::::
+
+::: {.neu-takeaway}
+**KEY MESSAGE** Name the journal, the guideline, the authors and the dates before the study starts.
+:::
+
+::: {.notes}
+Enough to finish Proposal Part 4 and the presentation slide on publication. Session 8 teaches journals, submission and peer review in full.
+
+Running example (FLUID-ICU, a cohort): STROBE. Journals: a critical care journal in MEDLINE, with a back-up. Authors: the ICU team who meet the ICMJE criteria, roles written down. First an abstract at a national critical care meeting, then submission within 6 months of the last patient.
+
+Timing: 3 minutes.
+:::
+
 ## Proposal builder 7: ethics, registration, feasibility, publication plan
 
 ::: {.neu-banner style="--c:#055F56"}
@@ -739,7 +795,6 @@ PROPOSAL BUILDER · 15 min
 ::: {.column width="60%"}
 ::: {.neu-activity-steps style="--c:#055F56"}
 - Proposal Part 4: ethics, registration, feasibility and publication plan (exercise sheet, Part B)
-- The instructor first shows each block for the running example
 :::
 :::
 ::: {.column width="40%"}
