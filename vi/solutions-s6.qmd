@@ -4,7 +4,9 @@ title: "Buổi 6: Lời giải"
 
 [Tải bản PDF](files/sessions/s6_solutions_VN.pdf) · [Quay lại Buổi 6](session6.qmd)
 
-**Nền tảng Nghiên cứu Lâm sàng · Cấp độ 1** · bản dành cho giảng viên (không phát trước buổi học)
+**Nền tảng Nghiên cứu Lâm sàng · Cấp độ 1** · Neudata
+
+Đáp án mẫu cho phiếu bài tập Buổi 6, gửi cho học viên sau buổi học. Câu trả lời khác vẫn được chấp nhận nếu cụ thể và nhất quán.
 
 Số thứ tự bài tập theo `s6_exercises_VN.md`. Mọi con số FLUID-ICU lấy từ các gói kết quả trong `FLUID-ICU/results_packs/` (dữ liệu mô phỏng). Mỗi đáp án ghi rõ bảng nào của gói kết quả.
 
@@ -44,8 +46,6 @@ Số thứ tự bài tập theo `s6_exercises_VN.md`. Mọi con số FLUID-ICU l
 | e | **Kiểm định t ghép cặp** | Cùng người bệnh đo hai lần, và hiệu số gần đối xứng. (Wilcoxon dấu hạng nếu lệch.) |
 | f | **Kiểm định McNemar** | Kết cục nhị phân đo hai lần trên cùng người bệnh (biến phân loại ghép cặp). |
 
-*Ghi chú cho giảng viên:* nếu có ai gợi ý "Chi bình phương" cho câu (f), hãy hỏi "đây có phải hai nhóm độc lập không?" Không phải. Cùng người bệnh được đo hai lần, nên dữ liệu ghép cặp và dùng McNemar.
-
 
 * * *
 
@@ -59,8 +59,6 @@ Số thứ tự bài tập theo `s6_exercises_VN.md`. Mọi con số FLUID-ICU l
 | D | **0.30**: xu hướng đi lên yếu, phân tán nhiều |
 
 Câu hỏi thêm: **không**, nếu chỉ dựa vào tương quan. r cao nghĩa là hai phương pháp cùng tăng cùng giảm, không có nghĩa là cho cùng giá trị. Hãy xem **mức độ đồng thuận**: biểu đồ Bland–Altman (hiệu số theo trung bình), hiệu số trung bình (độ lệch hệ thống) và giới hạn đồng thuận 95%. Rồi quyết định những khác biệt đó có chấp nhận được về mặt lâm sàng không.
-
-*Ghi chú cho giảng viên:* dữ liệu trên biểu đồ được mô phỏng với đúng các hệ số tương quan này.
 
 
 * * *
@@ -83,9 +81,7 @@ Trên lớp, mỗi học viên tự điền bảng cho Q1. Ở nhà, học viên
 
 **Câu Kết quả mẫu (Q1):** "Đến ngày 28, 134 trên 373 người bệnh (35.9%) có cân bằng dịch dương và 45 trên 245 người (18.4%) có cân bằng dịch âm đã tử vong (hiệu số nguy cơ 17.6 điểm phần trăm, khoảng tin cậy 95% 10.7 đến 24.4, p < 0.001)."
 
-*Ghi chú cho giảng viên:* Bảng 2 cũng cho RR 1.96, nhưng không có khoảng tin cậy. Hồi quy logistic thô ở Bảng 3 cho cùng p < 0.001.
-
-**Khi học viên làm lại bảng cho câu hỏi mình chọn (Q2 đến Q5)**
+**Khi bạn làm lại bảng cho câu hỏi mình chọn (Q2 đến Q5)**
 
 | Q | Kết cục và loại biến. Kiểm định | Nhóm cân bằng dịch âm | Nhóm cân bằng dịch dương | Tác động (KTC 95%) | Giá trị p |
 |---|---|---|---|---|---|
@@ -132,21 +128,17 @@ Câu Kết quả mẫu:
    - **"Xu hướng"** cho p = 0.08: khoảng tin cậy (0.95–2.70) chứa 1, nên không có ý nghĩa thống kê. Báo cáo ước lượng và khoảng tin cậy.
    - **"Làm giảm mê sảng 38%"** nhầm odds với nguy cơ. OR 0.62 là odds thấp hơn 38%, không phải nguy cơ. Mê sảng phổ biến, nên mức giảm nguy cơ nhỏ hơn. Câu này còn hàm ý nhân quả, trong khi quy trình giấc ngủ không được phân bổ ngẫu nhiên.
 
-*Ghi chú cho giảng viên:* bảng là dữ liệu giả lập. Các giá trị p khớp với khoảng tin cậy (tính từ sai số chuẩn trên thang logarit).
-
 
 * * *
 
 ## Bài tập 6: Đọc đường cong Kaplan–Meier
 
-1. Ở ngày 28, khoảng **82%** còn sống ở nhóm hạn chế dịch và khoảng **67%** ở nhóm chăm sóc thường quy (đọc ở điểm cuối mỗi đường cong). Chấp nhận ±3%.
+1. Ở ngày 28, khoảng **82%** còn sống ở nhóm hạn chế dịch và khoảng **67%** ở nhóm chăm sóc thường quy (đọc ở điểm cuối mỗi đường cong). Kết quả đọc trong khoảng ±3% đều được.
 2. Mỗi vạch là một người bệnh có **thông tin khuyết (censored)**: việc theo dõi dừng lại (mất theo dõi, chuyển viện, rút lui) mà chưa ghi nhận tử vong. Họ được tính là còn sống đến ngày đó.
 3. **67** người bệnh nhóm chăm sóc thường quy còn trong nhóm nguy cơ ở ngày 21. Con số giảm do **tử vong và thông tin khuyết**. Ở nhóm hạn chế dịch, 16 người tử vong nhưng 33 người rời khỏi nhóm nguy cơ (từ 100 xuống 67 ở ngày 28), vì 17 người có thông tin khuyết trước ngày 28.
 4. Kiểm định log-rank cho bằng chứng hai đường cong sống còn khác nhau (p = 0.009: kết quả khác biệt đến mức này sẽ hiếm gặp nếu hai chiến lược có cùng tỷ lệ sống). Nó **không** cho biết độ lớn tác động, khoảng tin cậy 95%, hay bất kỳ hiệu chỉnh nào theo yếu tố gây nhiễu.
 5. **Hồi quy Cox** cho tỷ số nguy cơ tức thời kèm khoảng tin cậy 95%. Kiểm tra giả định **nguy cơ tỷ lệ**: các đường cong cắt nhau hoặc hội tụ mạnh gợi ý HR không hằng định theo thời gian.
 6. Không. Thiếu số người còn trong nhóm nguy cơ, người đọc không thể thấy bao nhiêu người bệnh làm nền cho từng phần của đường cong. Phần cuối bên phải có thể chỉ dựa trên rất ít người bệnh. Các hướng dẫn báo cáo và người phản biện đều yêu cầu số liệu này.
-
-*Ghi chú cho giảng viên:* thử nghiệm là mô phỏng, và các giá trị được tính từ dữ liệu trên biểu đồ.
 
 
 * * *
@@ -161,8 +153,6 @@ Câu Kết quả mẫu:
 | d | **MNAR** (người bệnh diễn tiến xấu được chuyển viện). Tốt nhất là MAR, nếu lý do chuyển viện được ghi lại. | Sai lệch (tử vong bị ước tính thấp). Truy tìm tình trạng ngày 28 qua điện thoại hoặc hồ sơ, và làm phân tích độ nhạy. |
 | e | **MCAR** (thiếu theo thiết kế trong một tháng, không liên quan đến người bệnh), trừ khi người bệnh tháng đầu khác biệt | Thường không sai lệch. Kiểm tra xem người bệnh giai đoạn đầu có khác biệt không. |
 | f | **MAR**: phụ thuộc vào tuổi, được ghi cho mọi người | Lệch về phía chất lượng cuộc sống của người trẻ. Dùng quy gán đa bội có đưa tuổi vào. |
-
-*Ghi chú cho giảng viên:* với câu (d), phân tích độ nhạy có thể báo cáo kết quả chính cùng trường hợp tốt nhất (mọi người bệnh chuyển viện còn sống) và trường hợp xấu nhất (mọi người đều tử vong). Nếu kết luận đứng vững ở cả hai, kết luận đó vững chắc.
 
 
 * * *
@@ -193,7 +183,7 @@ Trên lớp, mỗi học viên làm Phần A và hai câu cho Q1. Phần B và C
 
 **Câu Kết quả mẫu (Q1):** "Cân bằng dịch dương có liên quan với tử vong 28 ngày cao hơn (OR thô 2.49, khoảng tin cậy 95% 1.70 đến 3.70). Sau khi hiệu chỉnh theo tuổi, SOFA, lactat, việc dùng thuốc vận mạch, thở máy và bệnh thận mạn, mối liên quan nhỏ hơn (OR hiệu chỉnh 1.62, khoảng tin cậy 95% 1.02 đến 2.59)."
 
-**Khi học viên làm lại Phần A cho câu hỏi mình chọn (Q2 đến Q5)**
+**Khi bạn làm lại Phần A cho câu hỏi mình chọn (Q2 đến Q5)**
 
 | Q | Ước lượng thô (KTC 95%), n | Ước lượng hiệu chỉnh (KTC 95%), n | Nguồn |
 |---|---|---|---|
@@ -212,7 +202,7 @@ Trên lớp, mỗi học viên làm Phần A và hai câu cho Q1. Phần B và C
 
 ## Bài tập 9: Xây dựng đề cương 6 (câu trả lời tốt trông như thế nào)
 
-Giảng viên điền phần này cho ví dụ xuyên suốt, một thử nghiệm so sánh chiến lược hạn chế dịch với chăm sóc thường quy.
+Câu trả lời mẫu cho ví dụ xuyên suốt, một thử nghiệm so sánh chiến lược hạn chế dịch với chăm sóc thường quy.
 
 ### 9.1 Phát biểu về cỡ mẫu
 
@@ -258,12 +248,3 @@ Số biến cố dự kiến: khoảng 277 ca tử vong (40% của 396 cộng 30
 | Biến nào dễ bị thiếu nhất, và vì sao? | Lactat lúc nhập ICU, ít được đo hơn ở người bệnh nhẹ (MAR, giải thích được bằng SOFA). Tình trạng ở ngày 28 của người bệnh chuyển sang bệnh viện khác (có thể là MNAR). |
 | Chúng tôi sẽ phòng ngừa thế nào? | Đưa lactat vào gói xét nghiệm lúc nhập ICU, có ô "không làm" trên phiếu thu thập, kiểm tra các mục bị thiếu hằng tuần, và gọi điện ở ngày 28 |
 | Chúng tôi sẽ báo cáo dữ liệu thiếu thế nào? | Số thiếu của từng biến trong Bảng 1, và sơ đồ dòng người tham gia cho thấy số bị mất |
-
-*Ghi chú cho giảng viên: kiểm tra nhanh khi đọc bản nháp.*
-
-| Thành phần | Đạt yêu cầu | Cần cải thiện |
-|---|---|---|
-| Cỡ mẫu | 4 thông số có nêu nguồn | "Mọi người bệnh trong một năm" |
-| Kế hoạch phân tích | Tóm tắt + kiểm định/mô hình + chỉ số tác động kèm khoảng tin cậy 95% | "Dữ liệu sẽ được phân tích bằng SPSS" |
-| Yếu tố gây nhiễu | Có nêu tên, có lý giải, trong giới hạn số biến cố trên mỗi biến | Chọn biến từng bước (stepwise), hiệu chỉnh cả yếu tố trung gian |
-| Dữ liệu thiếu | Dự kiến chỗ thiếu + phòng ngừa + báo cáo | Không có gì, hoặc "dữ liệu thiếu sẽ bị loại" |

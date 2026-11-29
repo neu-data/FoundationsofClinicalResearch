@@ -4,7 +4,11 @@ title: "Buổi 8: Lời giải"
 
 [Tải bản PDF](files/sessions/s8_solutions_VN.pdf) · [Quay lại Buổi 8](session8.qmd)
 
-Đáp án cho `s8_exercises_VN.md` (phiếu bài tập Buổi 8), Phần A–D. Số liệu trong Phần B lấy từ gói kết quả của từng câu hỏi (`FLUID-ICU/results_packs/QN/results_pack_QN_VN.md`, dữ liệu MÔ PHỎNG). Ghi chú giảng dạy đầy đủ cho Phần D nằm trong `appraisal_instructor_guide.md` (tiếng Anh).
+**Nền tảng Nghiên cứu Lâm sàng · Cấp độ 1** · Neudata
+
+Đáp án mẫu cho phiếu bài tập Buổi 8 (`s8_exercises_VN.md`, Phần A–D), gửi cho học viên sau buổi học. Câu trả lời khác vẫn được chấp nhận nếu cụ thể và nhất quán.
+
+Số liệu trong Phần B lấy từ gói kết quả của từng câu hỏi (`FLUID-ICU/results_packs/QN/results_pack_QN_VN.md`, dữ liệu MÔ PHỎNG).
 
 
 * * *
@@ -36,8 +40,6 @@ title: "Buổi 8: Lời giải"
 2. "Ở 48 người bệnh được phân bổ ngẫu nhiên, tử vong 28 ngày là 6 trên 24 ở nhóm hạn chế dịch và 6 trên 24 ở nhóm chứng (nguy cơ tương đối 1.0, khoảng tin cậy 95% 0.38 đến 2.66)."
 3. "Ở thuần tập ghép cặp ngày 1, cân bằng dịch dương không liên quan với tử vong 28 ngày (HR 1.17, khoảng tin cậy 95% 0.85 đến 1.60, P = 0.354)."
 
-*Ghi chú cho giảng viên.* Với câu 2, phần Bàn luận có thể thêm "thử nghiệm quá nhỏ để đánh giá tử vong". Với câu 3, không viết "không có tác động".
-
 ### A4. Tên đề tài từ PICO của bạn (ví dụ xuyên suốt)
 
 | Mục | Câu trả lời mẫu |
@@ -47,8 +49,6 @@ title: "Buổi 8: Lời giải"
 | Số từ | 15 (tiếng Anh) |
 | Đã nêu thiết kế? | ☑ (nghiên cứu thuần tập) |
 | Động từ chừng mực? | ☑ ("mối liên quan với", vì thiết kế là quan sát) |
-
-*Ghi chú cho giảng viên.* Thiết kế cũng có thể đặt sau dấu hai chấm ở cuối, như ở Buổi 7: "Cumulative fluid balance and 28-day mortality in adults with septic shock: a retrospective cohort study" (14 từ). Chấp nhận cả hai cách. Tên một thử nghiệm sẽ là "Randomised controlled trial of restrictive vs usual fluids in septic shock: effect on 28-day mortality" (15 từ).
 
 
 * * *
@@ -74,10 +74,10 @@ title: "Buổi 8: Lời giải"
 | Q4 | "Admission lactate and 28-day mortality in sepsis: complete-case and imputed analyses of a multicentre cohort" (Lactat lúc nhập ICU và tử vong 28 ngày trong sepsis: phân tích trường hợp đầy đủ và quy gán trong một nghiên cứu thuần tập đa trung tâm) | 15 |
 | Q5 | "Fluid balance and ICU length of stay in sepsis survivors: a multicentre cohort study" (Cân bằng dịch và thời gian nằm ICU ở người bệnh sepsis sống sót: nghiên cứu thuần tập đa trung tâm) | 14 |
 
-Mỗi tên bài đều nêu thiết kế và không dùng động từ nhân quả. Chấp nhận mọi tên bài đạt bước kiểm tra thứ năm.
+Mỗi tên bài đều nêu thiết kế và không dùng động từ nhân quả. Mọi tên bài đạt bước kiểm tra thứ năm đều được.
 
-### Ghi chú cho giảng viên: bản mẫu cho các phần khác (Q1)
-Các bản mẫu này dành cho phần Đặt vấn đề, Bàn luận và Tóm tắt đã học ở 8.1. Học viên không viết các phần này cho khóa học. Dùng bản mẫu để cho thấy mỗi phần làm gì, không dán nguyên văn. Số liệu lấy từ gói Q1 (Bảng 1 đến 6). Tài liệu tham khảo để dạng giữ chỗ [n].
+### Đặt vấn đề, Bàn luận và Tóm tắt mẫu (Q1)
+Các bản mẫu này minh họa phần Đặt vấn đề, Bàn luận và Tóm tắt đã học ở 8.1. Bạn không cần viết các phần này cho khóa học: hãy đọc để thấy mỗi phần làm gì, và không dán nguyên văn. Số liệu lấy từ gói Q1 (Bảng 1 đến 6). Tài liệu tham khảo để dạng giữ chỗ [n].
 
 **Đặt vấn đề mẫu (~300 từ, ba đoạn)**
 1. *Điều đã biết.* Dịch truyền tĩnh mạch là nền tảng trong điều trị sớm sepsis, nhưng dịch truyền vượt quá giai đoạn hồi sức sẽ tích lũy. Cân bằng dịch tích lũy dương có liên quan với tử vong cao hơn trong nhiều nghiên cứu quan sát, trong đó có một nghiên cứu thuần tập lớn ghép cặp theo điểm xu hướng cho thấy cân bằng dịch dương ở ngày ICU thứ 2 liên quan với tử vong 28 ngày cao hơn (HR 2.13) [Bài báo 2].
@@ -97,15 +97,6 @@ Các bản mẫu này dành cho phần Đặt vấn đề, Bàn luận và Tóm 
 **Phương pháp:** Nghiên cứu thuần tập tiến cứu đa trung tâm (dữ liệu giảng dạy mô phỏng) trên 620 người lớn bị sepsis tại bốn ICU, 2023–2024. Phơi nhiễm: cân bằng dịch tích lũy dương đến ngày ICU thứ 3. Kết cục: tử vong 28 ngày. Hồi quy logistic và Cox hiệu chỉnh theo tuổi, SOFA, lactat, thuốc vận mạch, thở máy và bệnh thận mạn. Quy gán đa bội cho lactat bị thiếu.
 **Kết quả:** Trong 618 người bệnh được phân tích, 373 người (60.4%) có cân bằng dịch dương. 134/373 (35.9%) so với 45/245 (18.4%) tử vong. OR thô là 2.49 (khoảng tin cậy 95% 1.70 đến 3.70) và OR hiệu chỉnh là 1.62 (khoảng tin cậy 95% 1.02 đến 2.59). Với quy gán là 1.70 (1.09 đến 2.64). HR hiệu chỉnh là 1.46 (khoảng tin cậy 95% 1.00 đến 2.13).
 **Kết luận:** Cân bằng dịch dương đến ngày 3 có liên quan ở mức vừa phải với tử vong 28 ngày. Phần lớn mối liên quan thô phản ánh mức độ nặng của bệnh. Cần một thử nghiệm ngẫu nhiên trước khi thay đổi chiến lược truyền dịch.
-
-*Ghi chú cho giảng viên: các điểm bàn luận cho Q2 đến Q5 (từ từng gói kết quả)*
-
-| Câu hỏi | Câu trả lời (bảng trong gói) | Hạn chế chính |
-|---|---|---|
-| Q2 AKI | OR hiệu chỉnh 1.27 mỗi 10 ml/kg (khoảng tin cậy 95% 1.16 đến 1.40) (Bảng 4 gói Q2) | Quan hệ nhân quả ngược: AKI thiểu niệu gây tích lũy dịch |
-| Q3 VFD | Hiệu chỉnh −0.61 ngày mỗi 10 ml/kg (khoảng tin cậy 95% −1.00 đến −0.21) (Bảng 3 gói Q3) | Số ngày không thở máy gộp cả tử vong và thở máy. Kết cục có phân phối lệch |
-| Q4 Lactat | OR hiệu chỉnh mỗi mmol/L 1.39 (CC, n = 527) so với 1.45 (MI, n = 620) (Bảng 4 gói Q4) | Không loại trừ được thiếu không ngẫu nhiên. MAR là hợp lý (thiếu ở người bệnh nhẹ hơn) |
-| Q5 Thời gian nằm ICU | Tỷ số trung bình nhân hiệu chỉnh 1.24 (khoảng tin cậy 95% 1.10 đến 1.39), người sống sót, n = 366 (Bảng 3 gói Q5) | Chỉ người sống sót (điều kiện hóa theo sống còn). Kết cục có phân phối lệch |
 
 
 * * *
@@ -146,14 +137,12 @@ Các bản mẫu này dành cho phần Đặt vấn đề, Bàn luận và Tóm 
 | R1.3 | "Cảm ơn người phản biện đã phát hiện điều này. 212 người bệnh được đưa vào và 4 người bị loại khỏi mô hình hiệu chỉnh vì thiếu lactat. Sơ đồ dòng và văn bản nay thể hiện 212 người được đưa vào và 208 người được phân tích, kèm lý do." | Hình 1, Kết quả tr.x |
 | R2.1 | (phản bác lịch sự) "Chúng tôi đồng ý tử vong 1 năm là quan trọng. Đề cương của chúng tôi, đã được hội đồng đạo đức chấp thuận, chỉ theo dõi người bệnh đến ngày 28, nên dữ liệu này không được thu thập. Chúng tôi nay nêu điều này như một hạn chế và đề xuất cho các nghiên cứu sau." | Hạn chế tr.x |
 
-*Ghi chú cho giảng viên: các điểm chấm.* Mọi nhận xét đều được trả lời. Lời cảm ơn không khúm núm. Mọi thay đổi đều có vị trí cụ thể. Không bịa thêm dữ liệu mới. Phản bác nào cũng có lý do (đề cương, chấp thuận của hội đồng đạo đức).
-
 
 * * *
 
 ## Phần D: Làm người phản biện (phiếu trả lời)
 
-Trên lớp, Bài báo 1 cần câu 4, 5, 7, 8 và 9, Bài báo 2 cần câu 4, 5, 8 và 9. Các dòng còn lại là đáp án bài về nhà. Chấp nhận "Không rõ" khi lý do hợp lý. Số trang là số trang của tạp chí.
+Trên lớp, Bài báo 1 cần câu 4, 5, 7, 8 và 9, Bài báo 2 cần câu 4, 5, 8 và 9. Các dòng còn lại là đáp án bài về nhà. "Không rõ" cũng được khi lý do hợp lý. Số trang là số trang của tạp chí.
 
 ### Bài báo 1: Boulet 2024 (thử nghiệm ngẫu nhiên thí điểm)
 

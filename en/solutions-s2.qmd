@@ -4,9 +4,9 @@ title: "Session 2: Solutions"
 
 [Download the PDF](files/sessions/s2_solutions.pdf) · [Back to Session 2](session2.qmd)
 
-**Foundations of Clinical Research · Level 1** · Neudata · *Instructor copy. Do not share before the session.*
+**Foundations of Clinical Research · Level 1** · Neudata
 
-Model answers. Other answers are fine if they are specific and consistent.
+Model answers for the Session 2 exercise sheet, shared after the session. Other answers are fine if they are specific and consistent.
 
 
 * * *
@@ -18,8 +18,6 @@ Model answers. Other answers are fine if they are specific and consistent.
 3. **Feasible**: a mortality outcome needs more than 1,000 patients.
 4. **"To estimate the proportion fluid-positive on day 3"**: a measurable verb. "Understand" is not measurable.
 5. **H0:** cumulative fluid balance at day 5 is the same with the restrictive protocol and with usual care.
-
-If many miss 4 or 5, spend one extra minute: objectives use measurable verbs; H0 always states "no difference".
 
 
 * * *
@@ -61,13 +59,6 @@ AND ("Mortality"[Mesh] OR mortality[tiab] OR death[tiab])
 **One filter, and why:** article type *Randomized Controlled Trial* and *Systematic Review*, because this is a treatment question. Other sensible filters are *Adult: 19+ years* (our population) and publication date *10 years* (current practice). Avoid *Free full text*, which loses key papers.
 
 **Share your search: synonyms the class may suggest** for the I block: `de-resuscitation[tiab]`, `deresuscitation[tiab]`, `"fluid balance"[tiab]`, `"Water-Electrolyte Balance"[Mesh]`.
-
-*Instructor note:* if a participant builds the search for Scenario C (delirium) from the Session 1 extra practice, this is a model string.
-```
-(Delirium[Mesh] OR delirium[tiab] OR "acute confusion"[tiab])
-AND ("Hip Fractures"[Mesh] OR "hip fracture*"[tiab])
-AND (prevent*[tiab] OR "multicomponent"[tiab] OR "non-pharmacological"[tiab] OR bundle[tiab])
-```
 
 **Common faults**
 - Missing brackets: `A OR B AND C` is read differently from `(A OR B) AND C`.
@@ -114,7 +105,7 @@ What good looks like: new structure; facts unchanged (28 days, mortality, days a
 
 **Fast finishers (Paper 2):** the title says **"Impact"** (causal); the abstract conclusion correctly says **"associated"**.
 
-**Common errors to correct in the debrief**
+**Common errors**
 - Writing "mortality" as the primary outcome.
 - Copying only the p-value and not the estimate with its 95% CI.
 - Calling the trial "double-blind". Clinicians, who prescribe the fluids, were not blinded.
@@ -125,15 +116,7 @@ What good looks like: new structure; facts unchanged (28 days, mortality, days a
 
 ## Exercise 4: Proposal builder 2 (what good looks like)
 
-The trainer models this live for the running example (the feasible pilot version A from Session 1). Each participant then does the same for their own question. Use it as the quality benchmark, not as the answer. The model follows the steps of the sheet.
-
-**Minutes 0–10: what the trainer shows**
-
-1. Run the full string from the PubMed demo (`s2_demo.md`, Strings to copy, Step 3) with the filters RCT and systematic review, adults, 10 years. Write the search record on screen: database, date, string, filters, number of results. The number changes every day, so read it from the screen.
-2. Screen the first titles aloud. Keep adults with sepsis or septic shock, a comparison of fluid strategies or fluid balance, and a trial, cohort or review. Skip children, burns and surgery, and trials of one fluid type against another (crystalloid against colloid). Participants suggest papers and keywords in the chat.
-3. Save Boulet 2024 and CLASSIC to Zotero (*Send to → Citation manager*) and fill their two worksheet rows together (model rows below).
-4. Search ClinicalTrials.gov for "septic shock" and "fluid" to show how to look for ongoing trials.
-5. Ask for keywords in the chat. Model answer: the four MeSH terms in step 5 below.
+Model for the running example (the feasible pilot version A from Session 1). Use it as a quality benchmark for your own question, not as the answer. The model follows the steps of the sheet.
 
 **1. Search record (also the "Search used for the references" box):** PubMed, the date, the string from Exercise 1, the filters (article type RCT and systematic review, adults, 10 years) and the number of hits. Then a check of ClinicalTrials.gov for ongoing trials.
 
@@ -145,8 +128,6 @@ The trainer models this live for the running example (the feasible pilot version
 | 3 | Meyhoff TS, et al. (CLASSIC) *N Engl J Med* 2022;386:2459–70 | Large RCT, septic shock, no difference in 90-day mortality |
 | 4 | Shapiro NI, et al. (CLOVERS) *N Engl J Med* 2023;388:499–510 | Large RCT, sepsis-induced hypotension, restrictive vs liberal, no difference in 90-day death before discharge |
 | 5 | Evans L, et al. Surviving Sepsis Campaign guidelines 2021. *Crit Care Med* 2021;49:e1063–e1143 | Current guideline; shows the remaining uncertainty |
-
-*Instructor note:* check citation details against PubMed before distributing. Participants must verify every reference themselves, which is exactly the habit to practise.
 
 **3. Literature review worksheet: model rows**
 
@@ -174,16 +155,6 @@ References, in the order first cited: (1) Hyun 2023, (2) CLASSIC, Meyhoff 2022, 
 | Working title | *Restrictive versus usual fluids in adults with septic shock: a pilot randomised trial* |
 | Number of words | 13 |
 | Keywords | 1. Fluid Therapy 2. Water-Electrolyte Balance 3. Critical Care 4. Vasoconstrictor Agents (MeSH terms not already in the title) |
-
-**Feedback guide when reading drafts (not a grade)**
-| Element | Good | Needs work |
-|---|---|---|
-| Search | String, database, date, filters and hits recorded; brackets correct | "We googled it"; no date; AND inside a block |
-| References | 5, relevant, include the best available design, exported to a reference manager | Websites, textbooks only, typed by hand, unread |
-| Literature review worksheet | Same columns for every paper; limitation column filled | Copied abstract sentences |
-| Problem statement | Known, then gap, then question and objectives; each fact cited | A literature dump; own data or results; unpublished local figures |
-| Title & keywords | 10–16 words; P, I/E, C and design visible; calibrated words; keywords add MeSH not in the title | "Fluids in the ICU"; abbreviations; "impact of" for an observational design |
-| Integrity | Own words, every claim cited | Sentences pasted from abstracts |
 
 
 * * *

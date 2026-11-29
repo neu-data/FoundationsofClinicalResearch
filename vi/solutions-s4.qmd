@@ -4,14 +4,14 @@ title: "Buổi 4: Lời giải"
 
 [Tải bản PDF](files/sessions/s4_solutions_VN.pdf) · [Quay lại Buổi 4](session4.qmd)
 
-**Nền tảng Nghiên cứu Lâm sàng · Cấp độ 1** · Tuần 4 · Thứ Bảy 19:30–22:30, trực tuyến · Neudata · Bản dành cho giảng viên
+**Nền tảng Nghiên cứu Lâm sàng · Cấp độ 1** · Tuần 4 · Thứ Bảy 19:30–22:30, trực tuyến · Neudata
 
-Đáp án phiếu bài tập Buổi 4. Các con số đã kiểm tra bằng `2x2_calculator.xlsx`. Gửi cho học viên sau buổi học, cho các mục bài về nhà và tự học.
+Đáp án mẫu cho phiếu bài tập Buổi 4, gửi cho học viên sau buổi học. Câu trả lời khác vẫn được chấp nhận nếu cụ thể và nhất quán. Các con số đã kiểm tra bằng `2x2_calculator.xlsx`.
 
 
 * * *
 
-## Phần A: Phát hiện sai lệch (cả lớp, 5 phút)
+## Phần A: Phát hiện sai lệch
 
 | # | Sai lệch chính | Vì sao | Một cách để giảm (bất kỳ cách nào sau đây) |
 |---|---|---|---|
@@ -36,9 +36,7 @@ Lỗi điển hình: gọi tình huống 2 là "nhiễu" vì các con số thay 
 
 * * *
 
-## Phần C: Hai phép tính bảng 2x2 (cả lớp, 15 phút)
-
-7 phút: mọi người tự làm cả hai phép tính. Sau đó khoảng 4 phút cho mỗi phép tính: mời hai hoặc ba người trả lời từng câu, rồi nhập bảng vào công cụ tính trên màn hình chia sẻ.
+## Phần C: Hai phép tính bảng 2x2
 
 ### Phép tính 1: thử nghiệm dịch truyền (200 người mỗi nhóm)
 
@@ -59,8 +57,6 @@ Lỗi điển hình: gọi tình huống 2 là "nhiễu" vì các con số thay 
 6. **Vì sao NNT khác ví dụ mẫu?** Cùng RR (0.67), nhưng nguy cơ nền thấp hơn (15% thay vì 30%), nên hiệu số tuyệt đối giảm một nửa (5 thay vì 10 điểm) và NNT tăng gấp đôi (20 thay vì 10).
 7. **Một câu cho đồng nghiệp:** "Với hạn chế dịch, 10 trên 100 người bệnh tử vong trước ngày 28, so với 15 trên 100 người với chăm sóc thường quy: cứ điều trị khoảng 20 người bệnh thì tránh được một ca tử vong."
 
-**Ghi chú cho giảng viên.** Các lỗi thường gặp là chia cho sai tổng số (50 hoặc 400), viết RD là 5 thay vì 0.05 rồi tính NNT = 0.2, và vẽ bảng với kết cục theo hàng.
-
 ### Phép tính 2: nghiên cứu bệnh–chứng về dịch truyền
 
 |  | Nhóm bệnh (lọc máu mới) | Nhóm chứng (không lọc máu) |
@@ -72,8 +68,6 @@ Lỗi điển hình: gọi tình huống 2 là "nhiễu" vì các con số thay 
 2. **Vì sao không tính được nguy cơ, RR hay NNT?** Nhà nghiên cứu tự chọn số người có và không lọc máu (40 và 80, tỷ lệ 1:2). Tỷ lệ cần lọc máu trong nghiên cứu do thiết kế quyết định, không phải do tự nhiên, nên "nguy cơ" tính theo hàng không có ý nghĩa. OR vẫn hợp lệ vì không phụ thuộc vào tỷ lệ chọn mẫu.
 3. **Quan hệ nhân quả ngược?** Có, rất có thể: thận suy giảm tạo ít nước tiểu hơn, và ít nước tiểu ra làm cân bằng dịch dương. Tổn thương thận có thể đã xảy ra trước.
 4. **Một câu cho đồng nghiệp:** "Người bệnh cần lọc máu có odds cân bằng dịch dương vào ngày 3 cao gấp khoảng sáu lần so với người bệnh ICU tương tự không cần lọc máu. Nghiên cứu quan sát này không thể chứng minh dịch truyền gây suy thận: người bệnh nặng hơn được truyền nhiều dịch hơn, và chính thận suy giảm làm cân bằng dịch dương."
-
-**Ghi chú cho giảng viên.** Nếu nhập các số này vào trang Association, công cụ sẽ cho "nguy cơ" 60% và 20%. Dùng điều này để nhấn mạnh cảnh báo màu đỏ trên trang: với dữ liệu bệnh–chứng, chỉ đọc OR.
 
 ### Thực hành thêm (tự học): thử nghiệm đệm chống loét
 
@@ -118,9 +112,7 @@ Các số này khớp với slide "Cùng một xét nghiệm, bối cảnh khác
 
 * * *
 
-## Phần E: Đọc biểu đồ rừng và chọn công cụ đánh giá nguy cơ sai lệch (cả lớp, 8 phút)
-
-4 phút: mọi người tự làm câu 1 đến 3, và công cụ a đến c nếu còn thời gian (không bắt buộc). Sau đó 4 phút: mời hai hoặc ba người trả lời từng câu.
+## Phần E: Đọc biểu đồ rừng và chọn công cụ đánh giá nguy cơ sai lệch
 
 Các con số được tính bằng gộp nghịch đảo phương sai (mô hình ảnh hưởng cố định) các log tỷ số nguy cơ trong `figs_sat2.py`.
 
@@ -136,7 +128,7 @@ Các con số được tính bằng gộp nghịch đảo phương sai (mô hìn
 
 1. **Trọng số lớn nhất:** Thử nghiệm 4 (38%). Đây là thử nghiệm lớn nhất với nhiều ca tử vong nhất (103), nên có khoảng tin cậy hẹp nhất.
 2. **Có thử nghiệm đơn lẻ nào rõ ràng không?** Không. Mọi khoảng tin cậy riêng lẻ đều cắt qua 1.
-3. **Kết quả gộp:** hình thoi không cắt qua 1. *"Qua sáu thử nghiệm này, chiến lược hạn chế dịch có liên quan với nguy cơ tử vong tương đối thấp hơn khoảng 21% (RR 0.79, khoảng tin cậy 95% 0.64 đến 0.98). Giới hạn trên gần với không có tác động."* (Với thử nghiệm ngẫu nhiên, có thể chấp nhận "làm giảm". Điểm chính là phải nêu khoảng tin cậy.) Gõ câu tốt nhất bạn nghe được lên màn hình chia sẻ.
+3. **Kết quả gộp:** hình thoi không cắt qua 1. *"Qua sáu thử nghiệm này, chiến lược hạn chế dịch có liên quan với nguy cơ tử vong tương đối thấp hơn khoảng 21% (RR 0.79, khoảng tin cậy 95% 0.64 đến 0.98). Giới hạn trên gần với không có tác động."* (Với thử nghiệm ngẫu nhiên, có thể chấp nhận "làm giảm". Điểm chính là phải nêu khoảng tin cậy.)
 4. **Thử nghiệm 3 (tự học):** không đáng lo nhiều. Thử nghiệm nhỏ (trọng số 5%, 15 ca tử vong) với khoảng tin cậy rất rộng, chồng lên mọi thử nghiệm khác. I² = 0% nghĩa là độ phân tán phù hợp với may rủi.
 
 **Chọn công cụ**
@@ -150,14 +142,14 @@ Các con số được tính bằng gộp nghịch đảo phương sai (mô hìn
 | e | Lactate tại giường so với phòng xét nghiệm | **QUADAS-2** (độ chính xác chẩn đoán) |
 | f | Thử nghiệm ngẫu nhiên theo cụm về ghi chép dịch | **RoB 2** (phiên bản cho thử nghiệm ngẫu nhiên theo cụm) |
 
-Lỗi thường gặp: chọn ROBINS-I cho bài của Hyun. Có thể chấp nhận kèm thảo luận (cân bằng dịch một phần là quyết định điều trị), nhưng lựa chọn thông thường cho nghiên cứu thuần tập về phơi nhiễm là Newcastle-Ottawa hoặc ROBINS-E.
+Lỗi thường gặp: chọn ROBINS-I cho bài của Hyun. Lựa chọn này có thể bảo vệ được (cân bằng dịch một phần là quyết định điều trị), nhưng lựa chọn thông thường cho nghiên cứu thuần tập về phơi nhiễm là Newcastle-Ottawa hoặc ROBINS-E.
 
 
 * * *
 
-## Phần F: Xây dựng đề cương 4 (nội dung làm mẫu trực tiếp)
+## Phần F: Xây dựng đề cương 4 (phơi nhiễm, kết cục và sai lệch)
 
-Giảng viên điền phần này trên màn hình chia sẻ trong 15 phút đầu, vừa làm vừa nói ra suy nghĩ. Sau đó mỗi học viên viết ba mục tương tự (2.4 đến 2.6) cho câu hỏi của mình. (Mục 2.1 đến 2.3, gồm thiết kế, bối cảnh và đối tượng, có trong `s3_solutions_VN.md`, Phần C.)
+Câu trả lời mẫu cho các mục 2.4 đến 2.6, dùng phiên bản quan sát của câu hỏi xuyên suốt. Hãy viết ba mục tương tự cho câu hỏi của bạn. (Mục 2.1 đến 2.3, gồm thiết kế, bối cảnh và đối tượng, có trong `s3_solutions_VN.md`, Phần C.)
 
 | Mục | Câu trả lời mẫu (phiên bản quan sát của câu hỏi xuyên suốt) |
 |---|---|
@@ -167,7 +159,7 @@ Giảng viên điền phần này trên màn hình chia sẻ trong 15 phút đ�
 
 **Khẳng định cuối cùng của tôi sẽ là:** "có liên quan với", vì đây là thiết kế quan sát. Cân bằng dịch không được phân bổ ngẫu nhiên, nên người bệnh nặng hơn có thể đã được truyền nhiều dịch hơn.
 
-**Các vấn đề thường gặp cần chú ý trong bản nháp**
+**Các vấn đề thường gặp cần tránh**
 
 1. Không có nhóm so sánh ("chúng tôi sẽ nghiên cứu những người bệnh được dùng X").
 2. Ba kết cục "chính", hoặc kết cục chính không có thời điểm đo.

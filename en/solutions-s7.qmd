@@ -4,7 +4,11 @@ title: "Session 7: Solutions"
 
 [Download the PDF](files/sessions/s7_solutions.pdf) · [Back to Session 7](session7.qmd)
 
-Answer keys for `s7_exercises.md` (Session 7 exercise sheet), Parts A–C. Numbers in Part C are from the results pack of each question (`FLUID-ICU/results_packs/QN/results_pack_QN.md`, SIMULATED data), and each one names its table in the pack. These keys are for the instructor.
+**Foundations of Clinical Research · Level 1** · Neudata
+
+Model answers for the Session 7 exercise sheet (`s7_exercises.md`, Parts A–C), shared after the session. Other answers are fine if they are specific and consistent.
+
+Numbers in Part C are from the results pack of each question (`FLUID-ICU/results_packs/QN/results_pack_QN.md`, SIMULATED data), and each one names its table in the pack.
 
 
 * * *
@@ -21,7 +25,7 @@ Answer keys for `s7_exercises.md` (Session 7 exercise sheet), Parts A–C. Numbe
 | 5 | **AMBER to RED**: salami slicing or redundant publication | Splitting one cohort into undisclosed separate papers distorts the evidence and can double-count patients. |
 | 6 | **RED** (amber if minor and fixed before submission): plagiarism | Copying words verbatim without quotation marks is plagiarism even with a citation. |
 
-*Instructor note: what to do instead (say it after each vote).*
+**What to do instead**
 1. Record the values as missing and report how many are missing. Next time, use a data-collection timetable and check against source documents.
 2. Pre-specify rules for implausible values in the data-quality plan (Session 5). Check the values against the source. If an exclusion is justified, report it and show the results with and without these patients.
 3. Thank the head of department in the Acknowledgements, or invite a real contribution so that all four criteria are met. Agree the author list in writing at the protocol stage.
@@ -29,16 +33,12 @@ Answer keys for `s7_exercises.md` (Session 7 exercise sheet), Parts A–C. Numbe
 5. Publish one main paper with all pre-specified outcomes. Any genuine secondary paper must cite the main one and add something new.
 6. Paraphrase in your own words and cite, or quote with quotation marks. Similarity-check software will flag copied text.
 
-*Instructor note: the example on the slide* (a colleague lent an ultrasound machine and asks for authorship) is **AMBER/RED**. Providing equipment is not authorship, so thank them in the Acknowledgements.
-
-*Instructor note: facilitation.* Run each scenario as a three-option poll. When the poll is split (often on 4a and 5), ask one person from each side for a reason in the chat, then state the rule. Honest error is not misconduct, but it must be corrected openly.
-
 
 * * *
 
 ## Part B: Proposal builder 7: model answers for the running example
 
-Running example: a retrospective cohort of fluid balance and 28-day mortality in adults with septic shock in our ICU. Fill in each block live on the shared screen, then participants write their own.
+Running example: a retrospective cohort of fluid balance and 28-day mortality in adults with septic shock in our ICU.
 
 ### B1. Ethics and consent
 | Question | Model answer |
@@ -90,8 +90,6 @@ Biggest feasibility risk: incomplete night and weekend fluid charts. One fix: a 
 | Results (expected) | "n patients. 28-day mortality x% vs y%. Adjusted OR (95% CI)." |
 | Conclusion | If positive: "A positive day-3 fluid balance was associated with higher 28-day mortality." If not: "We found no evidence of an association. The CI does not exclude a clinically relevant effect." |
 
-*Instructor note: common errors to correct.* "Consent will be obtained" with no who, when or how. Assuming a retrospective study needs no ethics review. Recruitment numbers copied from the sample-size calculation instead of the unit's admissions. No named place for the identifying file. CONSORT named for a cohort. "Impact" or "effect" in the title. An author list that includes people who only collected data. Expected results written as numbers ("mortality fell by 30%").
-
 
 * * *
 
@@ -114,8 +112,6 @@ Answers depend on the question each participant chose. All numbers are from that
 **Other analyses (block 5, STROBE 17, Tables 5 and 6, Figure 4).** In the 527 complete cases, the crude OR was 2.22 (95% CI 1.48 to 3.39). With multiple imputation (n = 620), the adjusted OR was 1.70 (95% CI 1.09 to 2.64) (Table 6). The association differed by heart failure (p for interaction = 0.031). The adjusted OR was 4.39 (95% CI 1.65 to 12.38) in patients with heart failure and 1.29 (95% CI 0.77 to 2.19) in those without (Table 5, Figure 4).
 
 **AI use.** None.
-
-*Instructor note.* Percentages from Table 1 are given as the pack rounds them. The 373 of 618 in the descriptive paragraph comes from the column headers of Table 1. The risk ratio in Table 2 (1.96) has no 95% CI in the pack, so the model reports the risk difference instead.
 
 ### Q2: acute kidney injury (AKI)
 | Block | What a correct draft contains (pack table) |
@@ -162,24 +158,9 @@ Answers depend on the question each participant chose. All numbers are from that
 | Q4 | Tables 1 to 4, Figures 1 to 3 |
 | Q5 | Tables 1 to 3, Figures 1 and 2 |
 
-*Instructor note: running the workshop.* Show the five Q1 model sentences in two or three minutes, then let everyone write on their own question for the rest of the 45 minutes. If the platform allows, put participants with the same question in one breakout room. Each still writes their own text. Visit each room and check block 1 and block 4 first, where most errors happen.
+### Model Methods for Q1 (from segment 7.3, ~300 words)
 
-*Instructor note: numbers that look inconsistent.* Q2 pack section 4 gives AKI in 302 of all 620 patients. The group comparison uses the 618 with a day-3 balance (230 + 71 = 301). Q4 counts lactate as missing in 93 of 620, while Q1 to Q3 give 91 of 618 (two of the 93 have no day-3 balance). Q5 starts from 441 survivors (Q4 Table 1), of whom 439 have a day-3 balance.
-
-*Instructor note: coaching checklist for any participant's draft*
-| Check | Typical fix |
-|---|---|
-| Results start with participants and flow | Add "Of 620 enrolled, 618 … 527 …" (pack section 2) |
-| Crude AND adjusted estimates (STROBE 16) | Add the missing one, with n |
-| Every table and figure from the pack included and cited | Add the missing ones (see the list above). Results left out are the most common gap |
-| No interpretation in Results | Move "because sicker patients…" to the Discussion |
-| Every effect has a 95% CI | Copy it from the pack |
-| Q4: complete-case AND imputed | Q4 pack Table 4: CC OR 1.39 (1.24 to 1.57), n = 527, vs MI 1.45 (1.29 to 1.64), n = 620, per mmol/L, adjusted for age, sex, diabetes, CKD and heart failure |
-| Q5: medians and IQR, survivors only | Q5 pack section 2: 439 survivors. Q5 pack Table 2: median ICU stay 7.5 (5.2 to 11.2) vs 4.8 (3.3 to 7.1) days |
-| Tables stand alone | Title, units, n per column, abbreviations in a footnote |
-| Working title and AI-use statement present | Add both, e.g. "AI use: none." or the one-line statement from the brief |
-
-### Instructor note: model Methods for Q1 (taught in 7.3, not written by participants, ~300 words)
+You do not write a Methods section for the course. Read this one as a model.
 
 **Study design and setting.** We analysed FLUID-ICU, a multicentre prospective cohort of consecutive adults with sepsis admitted to four intensive care units (ICUs A–D) between January 2023 and December 2024. FLUID-ICU is a simulated teaching dataset. No ethics approval or consent was required.
 

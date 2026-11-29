@@ -4,7 +4,9 @@ title: "Session 5: Solutions"
 
 [Download the PDF](files/sessions/s5_solutions.pdf) · [Back to Session 5](session5.qmd)
 
-**Foundations of Clinical Research** · instructor copy (do not distribute before the session)
+**Foundations of Clinical Research · Level 1** · Neudata
+
+Model answers for the Session 5 exercise sheet, shared after the session. Other answers are fine if they are specific and consistent.
 
 Exercise numbers follow `s5_exercises.md`. All FLUID-ICU numbers come from the results packs in `FLUID-ICU/results_packs/` (simulated data).
 
@@ -19,7 +21,7 @@ Exercise numbers follow `s5_exercises.md`. All FLUID-ICU numbers come from the r
 | b | Sex | **Binary** | Two categories. Coding 1/2 does not make it numerical. |
 | c | Glasgow Coma Scale | **Ordinal** | Ordered scores (3–15) with unequal steps. Often *analysed* like a number, which is acceptable if stated, but it is ordinal by nature. |
 | d | Source of sepsis | **Nominal** | Several categories, no natural order. |
-| e | Number of vasopressors | **Count** | Whole numbers 0–3. Accept "ordinal" if the participant argues it well. It is not continuous. |
+| e | Number of vasopressors | **Count** | Whole numbers 0–3. "Ordinal" is also fine if well argued. It is not continuous. |
 | f | Cumulative fluid balance (ml/kg) | **Continuous** | Can be negative or positive, with any value on the scale. The Paper 1 primary outcome. |
 | g | Alive at day 28 | **Binary** | Yes/no. |
 | h | Time to death, censored at day 28 | **Time-to-event** | Two pieces of information: how long, and whether the event happened. Analysed with Kaplan–Meier / Cox. |
@@ -27,8 +29,6 @@ Exercise numbers follow `s5_exercises.md`. All FLUID-ICU numbers come from the r
 | j | Blood group | **Nominal** | No order. |
 
 **Bonus:** any continuous variable (age, fluid balance, lactate). You can always group later, but you cannot recover the exact value from a group.
-
-*Instructor note:* common errors are calling GCS, time to death (this ignores censoring) or the number of vasopressors continuous.
 
 
 * * *
@@ -41,8 +41,6 @@ Exercise numbers follow `s5_exercises.md`. All FLUID-ICU numbers come from the r
 | b | Weight: ____ | No unit. Measured or estimated? When? | "Body weight at ICU admission (kg): [ ][ ][ ].[ ]   ☐ measured  ☐ estimated  ☐ not available" |
 | c | Comorbidities: ________ | Free text: impossible to analyse, spelling varies | Tick list: "Comorbidities present at admission (tick ALL that apply): ☐ diabetes ☐ chronic kidney disease ☐ heart failure ☐ COPD ☐ cirrhosis ☐ cancer ☐ none ☐ unknown" |
 | d | Lactate high? Y / N | Opinion ("high" by whose cut-off?), loses the value, no time point | "Serum lactate at ICU admission (mmol/L): [ ][ ].[ ]   ☐ not done" (define "high" later, in the analysis) |
-
-*Instructor note:* accept any version that passes the four checks (unit, time point, one reading, unknown option). Praise answers that notice that collecting the *number* is better than collecting a yes/no.
 
 
 * * *
@@ -108,14 +106,12 @@ All numbers come from Table 1 of the Q1 results pack (the same table is in the Q
 5. Model sentences: "Of 620 enrolled patients, 618 had a day-3 fluid balance, and 373 of them had a positive balance. Patients with a positive balance were more severely ill at admission (median SOFA 8 vs 6, vasopressor 55% vs 25%, mechanical ventilation 58% vs 40%)."
 6. Larger. The positive-balance group was sicker, and sicker patients die more, so the crude association mixes fluid with severity (confounding by indication).
 
-*Instructor note:* heart failure goes the other way, 43 (12%) vs 54 (22%), because clinicians give less fluid in heart failure. Session 6 confirms question 6: crude OR 2.49 vs adjusted 1.62 (Q1 pack, Table 3).
-
 
 * * *
 
 ## Exercise 7: [FLUID-ICU] A FLUID-ICU question as a PECO sentence
 
-In class, everyone fills in the table for Q1 alone, then a few people read their sentence. Participants fill it in again after choosing their own question at the end of Session 6.
+Fill in the table for Q1 first. Fill it in again for your own question once you have chosen it (before Session 6).
 
 **The table for Q1**
 
@@ -143,7 +139,7 @@ In class, everyone fills in the table for Q1 alone, then a few people read their
 
 ## Exercise 8: Proposal builder 5 (what a good answer looks like)
 
-The instructor fills this in for the running example, a trial of a restrictive fluid strategy against usual care.
+Model answer for the running example, a trial of a restrictive fluid strategy against usual care.
 
 ### 8.1 Variables table
 
@@ -192,12 +188,3 @@ In a trial, age, SOFA and lactate are the key baseline variables for Table 1 (se
 | Validation rules at entry (two examples from your data dictionary) | Age 18 to 110 years. fb_d5 between -100 and 300 ml/kg. |
 | Audit trail / cleaning log: who records changes? | REDCap records every change. The data manager keeps the cleaning log. |
 | Backups (3-2-1) and data-sharing statement in the consent form | Encrypted backups: three copies on two kinds of media, one off site. The consent form says that coded data may be shared with other researchers. |
-
-*Instructor note: quick check while modelling, and when reading drafts sent by email.*
-
-| Element | Good enough | Needs work |
-|---|---|---|
-| Variables table | Outcome, exposure and ≥ 3 confounders, all with a type | Confounders that are actually outcomes, no types |
-| Mini-CRF | 6–10 items, units, time points, unknown option | > 15 items, free text, no units |
-| Data dictionary | 3–5 rows with codes and allowed ranges | Names with spaces, no codes |
-| Data management | EDC or double entry, coded IDs, audit trail, backups | Patient names in the data file, no backups |

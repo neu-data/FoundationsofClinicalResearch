@@ -28,7 +28,7 @@ Buổi 6 (19:30-22:30, giải lao 20:40-20:55). Buổi nặng về kỹ thuật 
 
 FLUID-ICU xuất hiện lại ở 6.2 (so sánh) và 6.4 (mô hình, sống còn, dữ liệu thiếu): Q1 đầy đủ, Q2 đến Q5 ngắn gọn.
 
-Cuối buổi, mỗi học viên chọn một câu hỏi để viết phần Kết quả và nhận hướng dẫn bài tập bản thảo.
+Hướng dẫn bài tập bản thảo đã được gửi cùng tài liệu Buổi 6. Cuối buổi, mỗi học viên báo cho giảng viên câu hỏi mình đã chọn để viết phần Kết quả.
 :::
 
 ## Ôn tập: Buổi 5 trong ba câu hỏi
@@ -341,26 +341,8 @@ Giảm khác biệt một nửa: cần khoảng gấp bốn số người bệnh
 Bài báo 1: 70 so với 40 ml/kg, SD 35, lực thống kê 80%: 22 người mỗi nhóm, tổng 50 khi tính cả tử vong.
 
 Tác động kỳ vọng lấy từ nghiên cứu trước hoặc khác biệt nhỏ nhất đủ để thay đổi thực hành.
-:::
 
-## Trình diễn trực tiếp: công cụ tính cỡ mẫu trực tuyến
-
-::: {.neu-banner style="--c:#B5651D"}
-TRÌNH DIỄN TRỰC TIẾP · 5 phút
-:::
-
-::: {.neu-activity-steps style="--c:#B5651D"}
-- Khóa học cũng cung cấp công cụ tính cỡ mẫu: bảng tính cỡ mẫu của Neudata, hoặc công cụ trực tuyến miễn phí như OpenEpi
-:::
-
-::: {.notes}
-Trình diễn trực tiếp, 5 phút. Kịch bản: s6\_demo\_VN.md, Phần A. Mở công cụ tính trên màn hình chia sẻ.
-
-Hai trung bình: 70 so với 40 ml/kg, SD (độ lệch chuẩn) 35, lực thống kê 80%, alpha 5%: 22 mỗi nhóm (Bài báo 1). Hai tỷ lệ: tử vong 40% so với 30%: khoảng 356 mỗi nhóm.
-
-Đổi từng thông số một và cho lớp đoán chiều thay đổi trước: tác động nhỏ hơn, biến động (SD) lớn hơn hoặc lực thống kê cao hơn đều làm n tăng. Cộng thêm 10-20% cho người bỏ cuộc.
-
-Khi mất mạng: bảng tính cỡ mẫu. Học viên quan sát và dự đoán, không tự tính.
+Nói: khóa học cũng cung cấp công cụ tính cỡ mẫu (bảng tính cỡ mẫu của Neudata, gửi kèm phiếu bài tập). Các công cụ trực tuyến miễn phí như OpenEpi cũng làm được.
 :::
 
 ## Ba câu hỏi để chọn kiểm định
@@ -1780,7 +1762,7 @@ Thứ Bảy tuần sau: đạo đức, liêm chính, Phương pháp và Kết qu
 ## Sản phẩm thứ hai: phần Kết quả
 
 ::: {.neu-intro}
-Chọn một câu hỏi FLUID-ICU (Q1 đến Q5) ngay tối nay. Hướng dẫn bài tập bản thảo sẽ được gửi qua email.
+Anh chị đã nhận hướng dẫn bài tập bản thảo trước buổi học này. Hãy cho biết ngay bây giờ anh chị đã chọn câu hỏi FLUID-ICU nào (Q1 đến Q5).
 :::
 
 :::: {.neu-cards style="--n:3"}
@@ -1792,11 +1774,11 @@ Chọn một câu hỏi FLUID-ICU (Q1 đến Q5) ngay tối nay. Hướng dẫn 
 - Tên bài dự kiến
 :::
 ::: {.neu-card .plain style="--c:#0B376C"}
-[Không bắt buộc nộp]{.neu-card-title}
+[Được dạy, không viết]{.neu-card-title}
 
 - Phương pháp, Đặt vấn đề
 - Bàn luận, Tóm tắt
-- Đều được dạy ở Buổi 7 và 8
+- Dạy ở Buổi 7 và 8 để đọc bài báo và viết sau này
 :::
 ::: {.neu-card .plain style="--c:#5FA39B"}
 [Khi nào]{.neu-card-title}
@@ -1808,15 +1790,13 @@ Chọn một câu hỏi FLUID-ICU (Q1 đến Q5) ngay tối nay. Hướng dẫn 
 ::::
 
 ::: {.neu-takeaway}
-**THÔNG ĐIỆP CHÍNH** Báo cho giảng viên câu hỏi anh chị chọn ngay tối nay, trong khung chat hoặc qua email.
+**THÔNG ĐIỆP CHÍNH** Báo cho giảng viên câu hỏi anh chị đã chọn ngay bây giờ, trong khung chat hoặc qua email.
 :::
 
 ::: {.notes}
-Sản phẩm 2 (2 phút). Nói rõ: chúng tôi đưa kết quả, anh chị viết một phần Kết quả sẵn sàng để công bố, báo cáo mọi kết quả trong gói của mình. Các phần khác đều được dạy ở Buổi 7 và 8. Không bắt buộc nộp các phần này, nhưng nếu nộp, giảng viên vẫn nhận xét.
+Sản phẩm 2 (2 phút). Nói rõ: chúng tôi đưa kết quả, anh chị viết một phần Kết quả sẵn sàng để công bố, báo cáo mọi kết quả trong gói của mình, kèm tên bài dự kiến. Các phần khác được dạy ở Buổi 7 và 8 để anh chị đọc được bài báo và sau này viết cả bài báo. Không viết các phần này cho khóa học.
 
-Mời mọi người ghi câu hỏi mình chọn (Q1 đến Q5) vào khung chat. Các ví dụ mẫu thứ Bảy tuần sau dùng Q1, và gói nào cũng có cùng cấu trúc.
-
-Sau buổi học, gửi email hướng dẫn bài tập bản thảo (Manuscript\_Brief\_VN.pdf) và mẫu bản thảo.
+Hướng dẫn bài tập bản thảo (Manuscript\_Brief\_VN.pdf) và mẫu bản thảo đã được gửi email trước buổi học này, kèm đề nghị chọn một câu hỏi. Bây giờ mời mọi người ghi câu hỏi mình đã chọn (Q1 đến Q5) vào khung chat, hoặc gửi email ngay tối nay. Các ví dụ mẫu ở Buổi 7 dùng Q1, và gói nào cũng có cùng cấu trúc.
 :::
 
 ## Tổng kết và bài tập về nhà
@@ -1830,7 +1810,7 @@ THẢO LUẬN · 5 phút
 ::: {.neu-activity-steps style="--c:#1F5C7A"}
 - Câu hỏi cuối buổi trong khung chat: trong một câu, 'khoảng tin cậy 95% 1.48 đến 3.06' cho biết điều gì?
 - Về nhà: hoàn thành Phần 3 đề cương của chính anh chị. Bắt đầu các slide đề cương (mọi người đều nộp)
-- Chọn câu hỏi FLUID-ICU ngay tối nay và đọc gói kết quả của câu đó
+- Đọc gói kết quả của câu hỏi anh chị đã chọn
 :::
 :::
 ::: {.column width="40%"}
@@ -1839,7 +1819,7 @@ Tuần 7-8
 
 - Đề cương, đạo đức, đăng ký
 - Liêm chính nghiên cứu
-- Viết từng phần của bài báo
+- Viết bài báo, phần Kết quả của bạn
 - Công bố bài báo
 - Trình bày của người tình nguyện
 :::
@@ -1851,13 +1831,13 @@ Tuần 7-8
 :::
 
 ::: {.notes}
+Note-to-self: students should nominate presenters before Wednesday 16/12, otherwise I'll indicate!
+
 Tổng kết (22:25-22:30).
 
 Câu hỏi cuối buổi: 'khoảng tin cậy 95% 1.48 đến 3.06' cho biết gì? Câu trả lời tốt: HR thật có thể nằm trong khoảng 1.48 đến 3.06, đều trên 1. Mở đầu Buổi 7 bằng hai hoặc ba câu trả lời.
 
-Về nhà: Phần 3 đề cương, bắt đầu 6 slide, chọn câu hỏi và đọc gói kết quả.
-
-Sau buổi học: gửi email hướng dẫn bài tập bản thảo cho mọi người.
+Về nhà: Phần 3 đề cương, bắt đầu 6 slide, đọc gói kết quả của câu hỏi đã chọn.
 :::
 
 ## Trang bổ sung: Buổi 6

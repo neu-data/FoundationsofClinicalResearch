@@ -4,9 +4,9 @@ title: "Buổi 2: Lời giải"
 
 [Tải bản PDF](files/sessions/s2_solutions_VN.pdf) · [Quay lại Buổi 2](session2.qmd)
 
-**Nền tảng Nghiên cứu Lâm sàng · Cấp độ 1** · Neudata · *Bản dành cho giảng viên. Không chia sẻ trước buổi học.*
+**Nền tảng Nghiên cứu Lâm sàng · Cấp độ 1** · Neudata
 
-Đáp án mẫu. Câu trả lời khác vẫn được chấp nhận nếu cụ thể và nhất quán.
+Đáp án mẫu cho phiếu bài tập Buổi 2, gửi cho học viên sau buổi học. Câu trả lời khác vẫn được chấp nhận nếu cụ thể và nhất quán.
 
 
 * * *
@@ -18,8 +18,6 @@ title: "Buổi 2: Lời giải"
 3. **Feasible (khả thi)**: kết cục tử vong cần hơn 1000 người bệnh.
 4. **"Ước tính tỷ lệ người bệnh có cân bằng dịch dương vào ngày 3"**: động từ đo lường được. "Tìm hiểu" không đo lường được.
 5. **H0:** cân bằng dịch tích lũy ở ngày 5 như nhau khi dùng quy trình hạn chế dịch và khi chăm sóc thường quy.
-
-Nếu nhiều học viên sai câu 4 hoặc 5, dành thêm một phút: mục tiêu cụ thể dùng động từ đo lường được; H0 luôn phát biểu "không có khác biệt".
 
 
 * * *
@@ -65,14 +63,6 @@ AND ("Mortality"[Mesh] OR mortality[tiab] OR death[tiab])
 **Một bộ lọc, và vì sao:** loại bài *Randomized Controlled Trial* và *Systematic Review*, vì đây là câu hỏi về điều trị. Các bộ lọc hợp lý khác là *Adult: 19+ years* (đối tượng của câu hỏi) và năm công bố *10 years* (thực hành hiện tại). Tránh *Free full text*, vì bộ lọc này làm mất các bài báo quan trọng.
 
 **Chia sẻ chuỗi tìm kiếm: các từ đồng nghĩa cả lớp có thể gợi ý** cho khối I: `de-resuscitation[tiab]`, `deresuscitation[tiab]`, `"fluid balance"[tiab]`, `"Water-Electrolyte Balance"[Mesh]`.
-
-*Ghi chú cho giảng viên:* nếu học viên xây chuỗi tìm kiếm cho Tình huống C (mê sảng) trong phần thực hành thêm của Buổi 1, đây là chuỗi mẫu.
-
-```
-(Delirium[Mesh] OR delirium[tiab] OR "acute confusion"[tiab])
-AND ("Hip Fractures"[Mesh] OR "hip fracture*"[tiab])
-AND (prevent*[tiab] OR "multicomponent"[tiab] OR "non-pharmacological"[tiab] OR bundle[tiab])
-```
 
 **Lỗi thường gặp**
 - Thiếu ngoặc: `A OR B AND C` được hiểu khác với `(A OR B) AND C`.
@@ -120,7 +110,7 @@ Thế nào là tốt: cấu trúc mới; dữ kiện không đổi (28 ngày, t�
 
 **Ai làm xong sớm (Bài báo 2):** tiêu đề dùng **"Impact"** (tác động, hàm ý nhân quả); kết luận trong phần tóm tắt dùng đúng từ **"associated"** (có liên quan).
 
-**Lỗi thường gặp cần sửa khi tổng kết**
+**Lỗi thường gặp**
 - Ghi "tử vong" là kết cục chính.
 - Chỉ chép giá trị p mà không chép ước lượng kèm KTC 95%.
 - Gọi thử nghiệm là "mù đôi". Bác sĩ lâm sàng, người kê dịch, không được làm mù.
@@ -131,15 +121,7 @@ Thế nào là tốt: cấu trúc mới; dữ kiện không đổi (28 ngày, t�
 
 ## Bài tập 4: Xây dựng đề cương 2 (thế nào là tốt)
 
-Giảng viên làm mẫu trực tiếp cho ví dụ xuyên suốt (phiên bản thí điểm khả thi A từ Buổi 1). Sau đó mỗi học viên làm tương tự cho câu hỏi của mình. Dùng làm chuẩn chất lượng, không phải làm đáp án. Bài mẫu đi theo các bước của phiếu bài tập.
-
-**Phút 0–10: giảng viên trình bày gì**
-
-1. Chạy chuỗi tìm kiếm đầy đủ trong phần trình diễn PubMed (`s2_demo_VN.md`, Các chuỗi để sao chép, Bước 3) với bộ lọc RCT và tổng quan hệ thống, người lớn, 10 năm. Ghi lại trên màn hình: cơ sở dữ liệu, ngày, chuỗi tìm kiếm, bộ lọc, số kết quả. Số kết quả thay đổi mỗi ngày, nên đọc trực tiếp trên màn hình.
-2. Đọc to và sàng lọc các tiêu đề đầu tiên. Giữ bài ở người lớn bị sepsis hoặc sốc nhiễm khuẩn, có so sánh chiến lược dịch hoặc cân bằng dịch, là thử nghiệm, nghiên cứu thuần tập hoặc tổng quan. Bỏ bài ở trẻ em, bỏng, phẫu thuật, và thử nghiệm so sánh hai loại dịch (tinh thể với keo). Học viên gợi ý bài và từ khóa trong chat.
-3. Lưu Boulet 2024 và CLASSIC vào Zotero (*Send to → Citation manager*) và cùng điền hai dòng phiếu tổng quan (dòng mẫu bên dưới).
-4. Tìm "septic shock" và "fluid" trên ClinicalTrials.gov để chỉ cách tìm thử nghiệm đang tiến hành.
-5. Hỏi từ khóa trong chat. Đáp án mẫu: bốn thuật ngữ MeSH ở bước 5 bên dưới.
+Bài mẫu cho ví dụ xuyên suốt (phiên bản thí điểm khả thi A từ Buổi 1). Dùng làm chuẩn chất lượng cho câu hỏi của bạn, không phải làm đáp án. Bài mẫu đi theo các bước của phiếu bài tập.
 
 **1. Ghi lại tìm kiếm (cũng là ô "Chuỗi tìm kiếm đã dùng cho tài liệu tham khảo"):** PubMed, ngày tìm, chuỗi tìm kiếm từ Bài tập 1, các bộ lọc (loại bài RCT và tổng quan hệ thống, người lớn, 10 năm) và số kết quả. Sau đó kiểm tra ClinicalTrials.gov để tìm các thử nghiệm đang tiến hành.
 
@@ -152,8 +134,6 @@ Giảng viên làm mẫu trực tiếp cho ví dụ xuyên suốt (phiên bản 
 | 3 | Meyhoff TS, et al. (CLASSIC) *N Engl J Med* 2022;386:2459–70 | RCT lớn, sốc nhiễm khuẩn, không khác biệt về tử vong 90 ngày |
 | 4 | Shapiro NI, et al. (CLOVERS) *N Engl J Med* 2023;388:499–510 | RCT lớn, tụt huyết áp do sepsis, hạn chế dịch so với truyền dịch tự do, không khác biệt về tử vong trước khi ra viện trong 90 ngày |
 | 5 | Evans L, et al. Surviving Sepsis Campaign guidelines 2021. *Crit Care Med* 2021;49:e1063–e1143 | Hướng dẫn hiện hành; cho thấy những điều còn chưa chắc chắn |
-
-*Ghi chú cho giảng viên:* kiểm tra thông tin trích dẫn với PubMed trước khi phát. Học viên phải tự kiểm tra mọi tài liệu tham khảo, đó chính là thói quen cần luyện.
 
 **3. Bảng tổng quan tài liệu: dòng mẫu**
 
@@ -181,17 +161,6 @@ Tài liệu tham khảo, theo thứ tự trích dẫn lần đầu: (1) Hyun 202
 | Tên đề tài tạm thời | *Restrictive versus usual fluids in adults with septic shock: a pilot randomised trial* |
 | Số từ | 13 |
 | Từ khóa | 1. Fluid Therapy 2. Water-Electrolyte Balance 3. Critical Care 4. Vasoconstrictor Agents (thuật ngữ MeSH chưa có trong tên đề tài) |
-
-**Hướng dẫn phản hồi khi đọc bản nháp (không chấm điểm)**
-
-| Thành phần | Tốt | Cần cải thiện |
-|---|---|---|
-| Tìm kiếm | Ghi lại chuỗi tìm kiếm, cơ sở dữ liệu, ngày, bộ lọc và số kết quả; ngoặc đúng | "Chúng tôi tìm trên Google"; không có ngày; AND trong một khối |
-| Tài liệu tham khảo | 5 tài liệu, phù hợp, có thiết kế tốt nhất hiện có, xuất sang phần mềm quản lý tài liệu tham khảo | Website, chỉ có sách giáo khoa, gõ tay, chưa đọc |
-| Bảng tổng quan tài liệu | Cùng các cột cho mọi bài báo; cột hạn chế được điền | Chép câu từ phần tóm tắt |
-| Đặt vấn đề | Điều đã biết, rồi khoảng trống, rồi câu hỏi và mục tiêu; mỗi dữ kiện đều có trích dẫn | Liệt kê tài liệu; có số liệu hay kết quả của chính mình; số liệu địa phương chưa công bố |
-| Tên đề tài và từ khóa | 10–16 từ; thấy rõ P, I/E, C và thiết kế; từ ngữ chừng mực; từ khóa bổ sung MeSH chưa có trong tên đề tài | "Fluids in the ICU"; viết tắt; "impact of" cho thiết kế quan sát |
-| Liêm chính | Lời của chính mình, mọi khẳng định đều có trích dẫn | Câu dán nguyên từ phần tóm tắt |
 
 
 * * *

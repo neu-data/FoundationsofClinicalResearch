@@ -28,7 +28,7 @@ Session 6 (19:30-22:30, break 20:40-20:55). The most technical session: go slowl
 
 FLUID-ICU returns in 6.2 (comparisons) and 6.4 (models, survival, missing data): Q1 in full, Q2 to Q5 briefly.
 
-At the end, each participant chooses one question for the Results section and receives the manuscript brief.
+The manuscript brief went out with the Session 6 files. At the end, each participant tells the instructor which question they chose for the Results section.
 :::
 
 ## Recap quiz: Session 5 in three questions
@@ -341,26 +341,8 @@ Halve the difference: about four times the patients.
 Paper 1: 70 vs 40 ml/kg, SD 35, 80% power: 22 per group, 50 in total with deaths.
 
 The expected effect comes from earlier studies or the smallest difference that would change practice.
-:::
 
-## Live demo: an online sample-size calculator
-
-::: {.neu-banner style="--c:#B5651D"}
-LIVE DEMO · 5 min
-:::
-
-::: {.neu-activity-steps style="--c:#B5651D"}
-- We also provide a sample-size calculator: the Neudata spreadsheet, or a free online tool such as OpenEpi
-:::
-
-::: {.notes}
-Live demo, 5 minutes. Script: s6\_demo.md, Part A. Open the calculator on the shared screen.
-
-Two means: 70 vs 40 ml/kg, SD (standard deviation) 35, power 80%, alpha 5%: 22 per group (Paper 1). Two proportions: mortality 40% vs 30%: about 356 per group.
-
-Change one input at a time and ask the class to predict the direction first: a smaller effect, more variability (SD) or more power all raise n. Add 10-20% for drop-outs.
-
-Offline: the sample-size spreadsheet. Participants watch and predict, they do not calculate.
+Say: we also provide you with a sample-size calculator (the Neudata spreadsheet, sent with the exercise sheet). Free online tools such as OpenEpi do the same.
 :::
 
 ## Three questions choose the test
@@ -1780,7 +1762,7 @@ Next Saturday: ethics, integrity, Methods and Results (each participant writes t
 ## Your second product: the Results section
 
 ::: {.neu-intro}
-Choose one FLUID-ICU question (Q1 to Q5) tonight. The manuscript brief arrives by email.
+You received the manuscript brief before this session. Tell us now which FLUID-ICU question (Q1 to Q5) you have chosen.
 :::
 
 :::: {.neu-cards style="--n:3"}
@@ -1792,11 +1774,11 @@ Choose one FLUID-ICU question (Q1 to Q5) tonight. The manuscript brief arrives b
 - A working title
 :::
 ::: {.neu-card .plain style="--c:#0B376C"}
-[Optional to submit]{.neu-card-title}
+[Taught, not written]{.neu-card-title}
 
 - Methods, Introduction
 - Discussion, Abstract
-- All taught in Sessions 7 and 8
+- Taught in Sessions 7 and 8 for reading and later papers
 :::
 ::: {.neu-card .plain style="--c:#5FA39B"}
 [When]{.neu-card-title}
@@ -1808,15 +1790,13 @@ Choose one FLUID-ICU question (Q1 to Q5) tonight. The manuscript brief arrives b
 ::::
 
 ::: {.neu-takeaway}
-**KEY MESSAGE** Tell the instructor your question tonight, in the chat or by email.
+**KEY MESSAGE** Tell the instructor your question now, in the chat or by email.
 :::
 
 ::: {.notes}
-Product 2 (2 minutes). Say it plainly: we give you the results, you write a publication-ready Results section that reports all the results in your pack. The other sections are all taught in Sessions 7 and 8. Submitting them is optional, and we give feedback on them too.
+Product 2 (2 minutes). Say it plainly: we give you the results, you write a publication-ready Results section that reports all the results in your pack, with a working title. The other sections are taught in Sessions 7 and 8 so you can read papers and write a full paper later. You do not write them for the course.
 
-Ask everyone to post their question (Q1 to Q5) in the chat. The worked examples next Saturday use Q1, and every pack has the same structure.
-
-After the session, email the manuscript brief (Manuscript\_Brief.pdf) and the manuscript template.
+The manuscript brief (Manuscript\_Brief.pdf) and the manuscript template were emailed before this session, with the request to choose a question. Now ask everyone to post their question (Q1 to Q5) in the chat, or to email it tonight. The worked examples in Session 7 use Q1, and every pack has the same structure.
 :::
 
 ## Wrap-up and homework
@@ -1830,7 +1810,7 @@ DISCUSSION · 5 min
 ::: {.neu-activity-steps style="--c:#1F5C7A"}
 - Exit question in the chat: in one sentence, what does '95% CI 1.48 to 3.06' tell you?
 - Homework: finish Part 3 of your own proposal. Start your proposal slides (everyone submits them)
-- Choose your FLUID-ICU question tonight and read its results pack
+- Read the results pack of the question you chose
 :::
 :::
 ::: {.column width="40%"}
@@ -1839,7 +1819,7 @@ Weeks 7-8
 
 - Protocol, ethics, registration
 - Research integrity
-- Writing every section of a paper
+- Writing the paper, your Results
 - Getting published
 - Volunteer presentations
 :::
@@ -1851,13 +1831,13 @@ Weeks 7-8
 :::
 
 ::: {.notes}
+Note to self: participants should nominate presenters before Wednesday 16/12, otherwise I will choose them.
+
 Wrap-up (22:25-22:30).
 
 Exit question: what does '95% CI 1.48 to 3.06' tell you? Good answer: the true HR is plausibly 1.48 to 3.06, all above 1. Open Session 7 with two or three answers.
 
-Homework: Part 3 of the proposal, start the 6 slides, choose a question and read its results pack.
-
-After the session: email the manuscript brief to everyone.
+Homework: Part 3 of the proposal, start the 6 slides, read the results pack of their question.
 :::
 
 ## Extra slides: Session 6

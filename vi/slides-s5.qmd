@@ -26,7 +26,7 @@ format:
 ::: {.notes}
 Buổi 5 (19:30-22:30, giải lao 20:40-20:55). Hôm nay là dữ liệu, thứ Bảy tuần sau là phân tích.
 
-Mới: bộ dữ liệu mô phỏng của khóa học FLUID-ICU (620 người lớn bị sepsis) và năm câu hỏi, Q1 đến Q5. Cuối Buổi 6, mỗi học viên chọn một câu và viết phần Kết quả cho câu đó.
+Mới: bộ dữ liệu mô phỏng của khóa học FLUID-ICU (620 người lớn bị sepsis) và năm câu hỏi, Q1 đến Q5. Trước Buổi 6, mỗi học viên nhận hướng dẫn bài tập bản thảo, chọn một câu và viết phần Kết quả cho câu đó.
 
 Không có công thức: hình, ví dụ minh họa, câu kiểm tra. Không bao giờ bỏ câu kiểm tra.
 :::
@@ -808,7 +808,7 @@ Hỏi: sao không xóa người bệnh 210 tuổi? Kỳ vọng: phần còn lạ
 ## Năm câu hỏi, một bộ dữ liệu
 
 ::: {.neu-intro}
-Trên lớp, cả lớp cùng đi qua năm câu. Cuối Buổi 6, mỗi anh chị chọn một câu.
+Trên lớp, cả lớp cùng đi qua năm câu. Anh chị chọn một câu khi nhận hướng dẫn bài tập bản thảo, trước Buổi 6.
 :::
 
 :::: {.neu-cards style="--n:5"}
@@ -862,7 +862,7 @@ Q1 (câu hỏi chính) làm đầy đủ ở Buổi 5 và 6. Q2 đến Q5 làm n
 
 Mỗi câu hỏi có một gói kết quả (Results\_Pack\_Q1\_VN đến Q5\_VN, PDF, gửi qua email).
 
-Cuối Buổi 6, mỗi học viên chọn một câu hỏi và viết phần Kết quả từ gói kết quả đó.
+Mỗi học viên chọn một câu hỏi khi nhận hướng dẫn bài tập bản thảo (trước Buổi 6) và viết phần Kết quả từ gói kết quả đó.
 :::
 
 ## Bài tập: viết Câu hỏi 1 thành câu PECO
@@ -1566,7 +1566,7 @@ THẢO LUẬN · 5 phút
 ::: {.neu-activity-steps style="--c:#1F5C7A"}
 - Câu hỏi cuối buổi trong khung chat: một lỗi chất lượng dữ liệu tìm thấy trong FLUID-ICU, và cách sửa
 - Về nhà: hoàn thành Phần 3 (nửa đầu) đề cương của chính anh chị
-- Xem qua năm gói kết quả. Anh chị chọn câu hỏi vào cuối Buổi 6
+- Xem qua năm gói kết quả. Hướng dẫn bài tập bản thảo được gửi trước Buổi 6: hãy chọn câu hỏi khi đó
 :::
 :::
 ::: {.column width="40%"}

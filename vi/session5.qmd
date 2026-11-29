@@ -20,7 +20,7 @@ subtitle: "Tuần 5 · Thứ Bảy · trực tuyến, 19:30–22:30 (3 giờ, gi
 |:----|:----|---:|:------------------------------------------------------------|
 | 0:00 | 19:30 | 10 | Câu hỏi ôn tập |
 | 0:10 | 19:40 | 35 | **5.1 Dữ liệu tốt từ khâu thiết kế:** loại biến số, nguyên tắc thiết kế CRF, từ điển dữ liệu, kiểm tra tính hợp lệ, quản lý dữ liệu (EDC, nhập liệu kép, nhật ký thay đổi dữ liệu, sao lưu), phòng tránh dữ liệu bị thiếu; bài tập cả lớp: sửa các mục CRF |
-| 0:45 | 20:15 | 25 | **5.2 [DS] Làm quen bộ dữ liệu khóa học:** nghiên cứu FLUID-ICU, dữ liệu thô và dữ liệu đã làm sạch, các vấn đề chất lượng dữ liệu đã phát hiện, **trình diễn làm sạch dữ liệu bằng R** và nhật ký làm sạch dữ liệu; giới thiệu năm câu hỏi Q1 đến Q5 (mỗi học viên chọn một câu cho bản thảo của mình, chậm nhất cuối Buổi 6) |
+| 0:45 | 20:15 | 25 | **5.2 [DS] Làm quen bộ dữ liệu khóa học:** nghiên cứu FLUID-ICU, dữ liệu thô và dữ liệu đã làm sạch, các vấn đề chất lượng dữ liệu đã phát hiện, **trình diễn làm sạch dữ liệu bằng R** và nhật ký làm sạch dữ liệu; giới thiệu năm câu hỏi Q1 đến Q5 (mỗi học viên chọn một câu cho bản thảo của mình, trước Buổi 6) |
 | 1:10 | 20:40 | 15 | GIẢI LAO |
 | 1:25 | 20:55 | 35 | **5.3 Mô tả và trình bày dữ liệu:** trung bình/trung vị, SD/IQR, hình dạng phân phối, biểu đồ nào cho dữ liệu nào, biểu đồ tốt và chưa tốt, bảng đạt chuẩn công bố, Bảng 1 |
 | 2:00 | 21:30 | 25 | **5.4 [DS] Mô tả bộ dữ liệu khóa học:** trình diễn Bảng 1 và biểu đồ; cả lớp cùng đọc Bảng 1 và các biểu đồ của FLUID-ICU |
@@ -56,7 +56,7 @@ Nhấn **F** để toàn màn hình, **S** để xem ghi chú, **E** để in, *
 ## Sau buổi học (bài về nhà)
 
 - **Đề cương của bạn:** hoàn thành nửa đầu Phần 3 (bảng biến số, CRF thu gọn, các dòng từ điển dữ liệu, kế hoạch quản lý dữ liệu), dùng Bài tập 8 trong phiếu Buổi 5.
-- Xem qua năm gói kết quả (Q1 đến Q5) trên trang [Bộ dữ liệu](dataset.qmd). Bạn chọn câu hỏi của mình vào cuối Buổi 6.
+- Xem qua năm gói kết quả (Q1 đến Q5) trên trang [Bộ dữ liệu](dataset.qmd). Bạn chọn câu hỏi của mình trước Buổi 6, khi nhận hướng dẫn bản thảo.
 - **Tùy chọn:** Bài tập 1, 3, 4 và 5 trong phiếu Buổi 5 (phân loại biến số, chọn cách tóm tắt phù hợp, nhận xét một biểu đồ chưa tốt, tìm lỗi trong dữ liệu thô FLUID-ICU).
 
 ## Tài liệu liên quan

@@ -4,7 +4,9 @@ title: "Session 6: Solutions"
 
 [Download the PDF](files/sessions/s6_solutions.pdf) · [Back to Session 6](session6.qmd)
 
-**Foundations of Clinical Research** · instructor copy (do not distribute before the session)
+**Foundations of Clinical Research · Level 1** · Neudata
+
+Model answers for the Session 6 exercise sheet, shared after the session. Other answers are fine if they are specific and consistent.
 
 Exercise numbers follow `s6_exercises.md`. All FLUID-ICU numbers come from the results packs in `FLUID-ICU/results_packs/` (simulated data). Each answer names the pack table it comes from.
 
@@ -44,8 +46,6 @@ Exercise numbers follow `s6_exercises.md`. All FLUID-ICU numbers come from the r
 | e | **Paired t-test** | Same patients measured twice, and the differences are roughly symmetric. (Wilcoxon signed-rank if skewed.) |
 | f | **McNemar test** | Binary outcome measured twice in the same patients (paired categorical). |
 
-*Instructor note:* if someone suggests "chi-square" for (f), ask "are these two independent groups?" They are not. The same patients are measured twice, so the data are paired and McNemar applies.
-
 
 * * *
 
@@ -59,8 +59,6 @@ Exercise numbers follow `s6_exercises.md`. All FLUID-ICU numbers come from the r
 | D | **0.30**: weak rising trend, lots of scatter |
 
 Bonus: **no**, not on correlation alone. High r means the two methods rise and fall together, not that they give the same value. Look at **agreement**: a Bland–Altman plot (difference against average), the mean difference (bias) and the 95% limits of agreement. Then decide whether those differences are clinically acceptable.
-
-*Instructor note:* the plotted data were simulated with exactly these correlations.
 
 
 * * *
@@ -83,9 +81,7 @@ In class, everyone fills in the table for Q1 alone. Participants fill it in agai
 
 **Model Results sentence (Q1):** "By day 28, 134 of 373 patients (35.9%) with a positive fluid balance and 45 of 245 (18.4%) with a negative balance had died (risk difference 17.6 percentage points, 95% CI 10.7 to 24.4, p < 0.001)."
 
-*Instructor note:* Table 2 also gives RR 1.96, without a CI. The crude logistic regression in Table 3 gives the same p < 0.001.
-
-**When participants redo the table for their chosen question (Q2 to Q5)**
+**When you redo the table for your chosen question (Q2 to Q5)**
 
 | Q | Outcome and type. Test | Negative-balance group | Positive-balance group | Effect with 95% CI | p-value |
 |---|---|---|---|---|---|
@@ -132,21 +128,17 @@ Model Results sentences:
    - **"Trend"** for p = 0.08: the CI (0.95–2.70) includes 1, so it is not statistically significant. Report the estimate and CI.
    - **"Reduces delirium by 38%"** confuses odds with risk. OR 0.62 is a 38% lower *odds*, not risk. Delirium is common, so the risk reduction is smaller. It also implies causation, and the sleep protocol was not randomised.
 
-*Instructor note:* the table is mock data. The p-values are consistent with the CIs (computed from the log-scale standard error).
-
 
 * * *
 
 ## Exercise 6: Read a Kaplan–Meier curve
 
-1. About **82%** alive in the restrictive group and about **67%** in the usual-care group at day 28 (read where each curve ends). Accept ±3%.
+1. About **82%** alive in the restrictive group and about **67%** in the usual-care group at day 28 (read where each curve ends). Readings within ±3% are fine.
 2. Each tick is a **censored** patient: follow-up stopped (lost to follow-up, transferred, withdrew) without death being observed. They count as alive up to that day.
 3. **67** usual-care patients were at risk at day 21. The number falls because of **deaths and censoring**. In the restrictive group 16 died but 33 left the risk set (from 100 to 67 at day 28), because 17 were censored before day 28.
 4. The log-rank test gives evidence that the two survival curves differ (p = 0.009: results this different would be unusual if the strategies had the same survival). It does **not** give the size of the effect, its 95% CI, or any adjustment for confounders.
 5. **Cox regression** gives the hazard ratio with a 95% CI. Check the **proportional-hazards** assumption: curves that cross or converge strongly suggest the HR is not constant over time.
 6. No. Without numbers at risk the reader cannot see how many patients support each part of the curve. The right-hand end may rest on very few patients. Reporting guidelines and reviewers expect them.
-
-*Instructor note:* the trial is simulated, and the values were computed from the plotted data.
 
 
 * * *
@@ -161,8 +153,6 @@ Model Results sentences:
 | d | **MNAR** (deteriorating patients are transferred). At best MAR, if the reason for transfer is recorded. | Biased (mortality underestimated). Chase day-28 status by phone or records, and run a sensitivity analysis. |
 | e | **MCAR** (missing by design for one month, unrelated to patients), unless patients in the first month differed | Usually unbiased. Check whether early patients differed. |
 | f | **MAR**: depends on age, recorded for all | Biased towards younger patients' quality of life. Use multiple imputation including age. |
-
-*Instructor note:* for (d), a sensitivity analysis can report the main result plus a best case (all transferred patients alive) and a worst case (all died). If the conclusion holds in both, it is robust.
 
 
 * * *
@@ -193,7 +183,7 @@ In class, everyone does Part A and the two sentences for Q1. Parts B and C are h
 
 **Model Results sentences (Q1):** "Positive fluid balance was associated with higher 28-day mortality (crude OR 2.49, 95% CI 1.70 to 3.70). After adjustment for age, SOFA, lactate, vasopressor use, mechanical ventilation and chronic kidney disease, the association was smaller (adjusted OR 1.62, 95% CI 1.02 to 2.59)."
 
-**When participants redo Part A for their chosen question (Q2 to Q5)**
+**When you redo Part A for your chosen question (Q2 to Q5)**
 
 | Q | Crude estimate (95% CI), n | Adjusted estimate (95% CI), n | Source |
 |---|---|---|---|
@@ -212,7 +202,7 @@ In class, everyone does Part A and the two sentences for Q1. Parts B and C are h
 
 ## Exercise 9: Proposal builder 6 (what a good answer looks like)
 
-The instructor fills this in for the running example, a trial of a restrictive fluid strategy against usual care.
+Model answer for the running example, a trial of a restrictive fluid strategy against usual care.
 
 ### 9.1 Sample-size statement
 
@@ -258,12 +248,3 @@ Expected number of events: about 277 deaths (40% of 396 plus 30% of 396). Maximu
 | Which variables are most likely to be missing, and why? | Lactate at admission, which is less often measured in less sick patients (MAR, explained by SOFA). Day-28 status in patients transferred to another hospital (possibly MNAR). |
 | How will we prevent it? | Lactate in the admission bundle, a "not done" box on the CRF, weekly checks of missing items, and a phone call at day 28 |
 | How will we report missingness? | n missing per variable in Table 1, and a flow diagram showing losses |
-
-*Instructor note: quick check when reading drafts.*
-
-| Element | Good enough | Needs work |
-|---|---|---|
-| Sample size | 4 inputs with a stated source | "All patients in one year" |
-| Analysis plan | Summary + test/model + effect measure with 95% CI | "Data will be analysed with SPSS" |
-| Confounders | Named, justified, within events-per-variable | Stepwise selection, mediators adjusted |
-| Missing data | Expected gaps + prevention + reporting | Nothing, or "missing data will be excluded" |

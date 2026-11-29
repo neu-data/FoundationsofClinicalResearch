@@ -26,7 +26,7 @@ format:
 ::: {.notes}
 Session 5 (19:30-22:30, break 20:40-20:55). Today the data, next Saturday the analysis.
 
-New: the simulated course dataset FLUID-ICU (620 adults with sepsis) and five questions, Q1 to Q5. At the end of Session 6 each participant chooses one and writes its Results section.
+New: the simulated course dataset FLUID-ICU (620 adults with sepsis) and five questions, Q1 to Q5. Before Session 6 each participant receives the manuscript brief, chooses one question and then writes its Results section.
 
 No formulas: picture, worked example, check. Never skip the checks.
 :::
@@ -807,7 +807,7 @@ Ask: why not delete the patient aged 210? Expected: the rest of the record is va
 ## Five questions, one dataset
 
 ::: {.neu-intro}
-In class we work through all five together. At the end of Session 6 you choose one.
+In class we work through all five together. You choose one when the manuscript brief arrives, before Session 6.
 :::
 
 :::: {.neu-cards style="--n:5"}
@@ -861,7 +861,7 @@ Q1 (the primary question) is done in full in Sessions 5 and 6. Q2 to Q5 more bri
 
 Each question has a results pack (Results\_Pack\_Q1 to Q5, PDF, sent by email).
 
-At the end of Session 6 each participant chooses one question and writes its Results section from the pack.
+Each participant chooses one question when the manuscript brief arrives (before Session 6) and writes its Results section from the pack.
 :::
 
 ## Exercise: Question 1 as a PECO sentence
@@ -1565,7 +1565,7 @@ DISCUSSION · 5 min
 ::: {.neu-activity-steps style="--c:#1F5C7A"}
 - Exit question in the chat: one data-quality problem found in FLUID-ICU, and how it was fixed
 - Homework: finish Part 3 (first half) of your own proposal
-- Look through the five results packs. You choose your question at the end of Session 6
+- Look through the five results packs. The manuscript brief arrives before Session 6: choose your question then
 :::
 :::
 ::: {.column width="40%"}

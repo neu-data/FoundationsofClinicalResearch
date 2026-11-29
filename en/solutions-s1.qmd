@@ -4,9 +4,9 @@ title: "Session 1: Solutions"
 
 [Download the PDF](files/sessions/s1_solutions.pdf) · [Back to Session 1](session1.qmd)
 
-**Foundations of Clinical Research · Level 1** · Neudata · *Instructor copy. Do not share before the session.*
+**Foundations of Clinical Research · Level 1** · Neudata
 
-Model answers. Other answers are fine if they are specific and consistent.
+Model answers for the Session 1 exercise sheet, shared after the session. Other answers are fine if they are specific and consistent.
 
 
 * * *
@@ -58,7 +58,7 @@ Common error: choosing "septic shock" as the outcome. It has already happened an
 
 ## Exercise 1 (whole class): rescue the running example
 
-**Poll:** there is no single right answer. All three versions are feasible. If the vote is split, work on A.
+**Poll:** there is no single right answer. All three versions are feasible.
 
 The class fills the table, the sentence, the type and the FINER check for the chosen version. Model answers for each version follow. No H0 and H1 here (they come in 1.3).
 
@@ -119,8 +119,6 @@ FINER: F green (routine charts) · I green (shows the size of the problem here) 
 
 **H1:** Cumulative fluid balance at day 5 differs between the groups.
 
-*Instructor note:* a third, exploratory objective is fine if a participant adds one, for example to describe 28-day mortality and kidney injury needing dialysis in each group.
-
 **What good looks like**
 - H0 always states "no difference / no association".
 - H1 is usually "differs" (in either direction).
@@ -132,7 +130,7 @@ FINER: F green (routine charts) · I green (shows the size of the problem here) 
 
 ## Exercise 3 (individual): Proposal builder 1, what good looks like
 
-The trainer models Part 1 on screen for version A of the running example. The model follows steps 1 to 4 of the sheet.
+Model answer for version A of the running example. It follows steps 1 to 4 of the sheet.
 
 **Problem:** fluid overload in adults with septic shock in our ICU.
 
@@ -149,15 +147,6 @@ The trainer models Part 1 on screen for version A of the running example. The mo
 3. To describe 28-day mortality and kidney injury needing dialysis in each group (exploratory).
 
 **Hypothesis:** H0: cumulative fluid balance at day 5 is the same in both groups. H1: it differs.
-
-**Feedback guide when reading drafts (not a grade)**
-| Element | Good | Needs work |
-|---|---|---|
-| Topic | One focused problem from the participant's department | Three problems merged; "improve care in the ICU" |
-| Question | All PICO(T) elements; one primary outcome with time point | Two outcomes; no comparison; vague population |
-| FINER | Each letter justified; red letters fixed | Ticked without thought |
-| Aim/objectives | One aim; 2–3 measurable objectives; primary marked | "To understand…", "to study…"; more than 4 objectives |
-| Hypothesis | Matches primary objective; H0 and H1; or correctly "descriptive" | Hypothesis about a different outcome |
 
 
 * * *

@@ -4,16 +4,14 @@ title: "Session 3: Solutions"
 
 [Download the PDF](files/sessions/s3_solutions.pdf) · [Back to Session 3](session3.qmd)
 
-**Foundations of Clinical Research** · Week 3 · Saturday 19:30-22:30, online · Neudata · Instructor copy
+**Foundations of Clinical Research · Level 1** · Week 3 · Saturday 19:30-22:30, online · Neudata
 
-Answer key for the Session 3 exercise sheet. Share it after the session for the extra-practice items.
+Model answers for the Session 3 exercise sheet, shared after the session. Other answers are fine if they are specific and consistent.
 
 
 * * *
 
-## Part A: Name that design (whole class, 15 minutes)
-
-About 2.5 minutes per abstract. Poll options: cross-sectional, case-control, cohort, non-randomised study, RCT, systematic review.
+## Part A: Name that design
 
 | # | Design | Evidence in the abstract | Why (the three questions) |
 |---|---|---|---|
@@ -23,13 +21,6 @@ About 2.5 minutes per abstract. Poll options: cross-sectional, case-control, coh
 | 4 | **Retrospective cohort** | "divided them by whether their fluid balance ... was positive or negative", "then compared how many ... died" | Uses old records (so many people say "case-control"), but patients were selected and grouped by EXPOSURE, and the outcome came later. Selection by exposure = cohort. This is the logic of Paper 2 (Hyun 2023). |
 | 5 | **Non-randomised intervention study** (before-after, quasi-experimental) | "introduced a fluid-restriction protocol for all patients ... on 1 January", "before ... after" | The unit assigned the intervention (to everyone, at one time), but not at random. Mortality may change for other reasons over time (season, staff, other projects), so this is weak for cause. With many monthly points before and after, it could be analysed as an interrupted time series, which is much stronger. |
 | 6 | **Systematic review with meta-analysis** | "searched three databases", "assessed each trial's risk of bias", "pooled" | A study of studies: systematic search and appraisal (review) plus pooling of numbers (meta-analysis). |
-
-**Facilitation notes**
-
-- Abstracts **3** and **4** cause most discussion. For both, ask: *"How were people chosen: by what happened to them later, or by what they received?"*
-- For 5, ask: *"Who decided the intervention? Was chance involved?"*
-- Accept "cross-sectional" for abstract 2 without "analytical"; the point is the single time point.
-- If someone writes "retrospective study" alone, push for the full name: retrospective *what*?
 
 ### Extra practice (self-study): answers
 
@@ -48,9 +39,7 @@ About 2.5 minutes per abstract. Poll options: cross-sectional, case-control, coh
 
 * * *
 
-## Part B: Choose the design (whole class, 15 minutes)
-
-About 2 minutes per question (10 minutes), then 5 minutes for participants' own questions in the chat.
+## Part B: Choose the design
 
 | # | Best feasible design | Reason | Main weakness |
 |---|---|---|---|
@@ -60,12 +49,7 @@ About 2 minutes per question (10 minutes), then 5 minutes for participants' own 
 | 4 | **Qualitative**: in-depth interviews or focus groups with night nurses | A "why" question about experience and work practice; numbers cannot answer it | Findings are not generalisable as numbers; depends on interviewer skill; small purposive sample |
 | 5 | **Pilot or feasibility study** | The question is "can we do it?" (recruitment, delivery, data completeness), not "does it work?" | Cannot show effectiveness; success criteria must be about feasibility |
 
-**Your own question (chat).** Answers vary. Read out four or five. Push for **feasibility**: one unit, no funding, 12-24 months often means a retrospective cohort, a cross-sectional study or an interrupted time series rather than a trial. Check the claim: an observational design must say "associated with".
-
-**Facilitation notes**
-
-- The most common error is choosing an RCT for everything. For question 2, accept "RCT" only if the volunteer explains that ICUs (not patients) are randomised.
-- For question 3, "before-after study" is half right. Ask how to make it stronger (more time points, compare with the trend, a control series).
+**Your own question.** Answers vary. Think about **feasibility**: one unit, no funding, 12-24 months often means a retrospective cohort, a cross-sectional study or an interrupted time series rather than a trial. Check the claim: an observational design must say "associated with".
 
 ### Extra practice (self-study): answers
 
@@ -79,9 +63,9 @@ About 2 minutes per question (10 minutes), then 5 minutes for participants' own 
 
 * * *
 
-## Part C: Proposal builder 3 (what to model live)
+## Part C: Proposal builder 3 (design, setting and population)
 
-The instructor fills this in on the shared screen during the first 15 minutes, thinking aloud. Each participant then writes the same three sections (2.1 to 2.3) for their own question. There are no groups: every participant writes and submits their own proposal.
+Model answer for sections 2.1 to 2.3, using the observational version of the running question. Write the same three sections for your own question.
 
 | Section | Model answer (observational version of the running question) |
 |---|---|
@@ -95,9 +79,9 @@ The instructor fills this in on the shared screen during the first 15 minutes, t
 |---|---|---|
 | ICU admission to day 3: cumulative fluid balance from the fluid charts | From day 3 to day 28 | Death from any cause by day 28, from the ICU register and the hospital record |
 
-**Common problems to look for in the chat and in the drafts**
+**Common problems to avoid**
 
 1. RCT chosen for a question that cannot be randomised (harm, prognosis, risk factors).
 2. Exclusion criteria that repeat inclusion criteria in the negative ("age under 18").
-3. Overambitious setting (five hospitals, 2,000 patients) for one participant with no funding. Point back to FINER (Feasible, Interesting, Novel, Ethical, Relevant).
+3. Overambitious setting (five hospitals, 2,000 patients) for one person with no funding. Check it against FINER (Feasible, Interesting, Novel, Ethical, Relevant).
 4. No data source named for a retrospective design (which register, which charts?).

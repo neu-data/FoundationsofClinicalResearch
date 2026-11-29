@@ -4,7 +4,11 @@ title: "Session 8: Solutions"
 
 [Download the PDF](files/sessions/s8_solutions.pdf) · [Back to Session 8](session8.qmd)
 
-Answer keys for `s8_exercises.md` (Session 8 exercise sheet), Parts A–D. Numbers in Part B are from the results pack of each question (`FLUID-ICU/results_packs/QN/results_pack_QN.md`, SIMULATED data). The full teaching notes for Part D are in `appraisal_instructor_guide.md`.
+**Foundations of Clinical Research · Level 1** · Neudata
+
+Model answers for the Session 8 exercise sheet (`s8_exercises.md`, Parts A–D), shared after the session. Other answers are fine if they are specific and consistent.
+
+Numbers in Part B are from the results pack of each question (`FLUID-ICU/results_packs/QN/results_pack_QN.md`, SIMULATED data).
 
 
 * * *
@@ -33,8 +37,6 @@ Answer keys for `s8_exercises.md` (Session 8 exercise sheet), Parts A–D. Numbe
 2. "In the 48 randomised patients, 28-day mortality was 6 of 24 in the restrictive group and 6 of 24 in the control group (relative risk 1.0, 95% CI 0.38 to 2.66)."
 3. "In the Day-1 matched cohort, a positive fluid balance was not associated with 28-day mortality (HR 1.17, 95% CI 0.85 to 1.60, P = 0.354)."
 
-*Instructor note.* For sentence 2, the Discussion can add that "the trial was too small to assess mortality". For sentence 3, do not write "had no effect".
-
 ### A4. A title from your PICO (running example)
 | Item | Model answer |
 |---|---|
@@ -43,8 +45,6 @@ Answer keys for `s8_exercises.md` (Session 8 exercise sheet), Parts A–D. Numbe
 | Word count | 15 |
 | Design named? | ☑ (cohort study) |
 | Calibrated verb? | ☑ ("association with", as the design is observational) |
-
-*Instructor note.* The design can also come after a colon at the end, as in Session 7: "Cumulative fluid balance and 28-day mortality in adults with septic shock: a retrospective cohort study" (14 words). Accept both. A trial title would read "Randomised controlled trial of restrictive vs usual fluids in septic shock: effect on 28-day mortality" (15 words).
 
 
 * * *
@@ -70,10 +70,10 @@ Answers depend on the question each participant chose. Numbers are from that que
 | Q4 | "Admission lactate and 28-day mortality in sepsis: complete-case and imputed analyses of a multicentre cohort" | 15 |
 | Q5 | "Fluid balance and ICU length of stay in sepsis survivors: a multicentre cohort study" | 14 |
 
-Each title names the design and uses no causal verb. Accept any title that passes the fifth check.
+Each title names the design and uses no causal verb. Any title that passes the fifth check is fine.
 
-### Instructor note: models for the other sections (Q1)
-These models are for the Introduction, Discussion and Abstract taught in 8.1. Participants do not write these sections for the course. Use the models to show what each section does. Do not paste them. Numbers are from pack Q1 (Tables 1 to 6). References are placeholders [n].
+### Model Introduction, Discussion and Abstract (Q1)
+These models show the Introduction, Discussion and Abstract taught in 8.1. You do not write these sections for the course: read them to see what each section does, and do not paste them. Numbers are from pack Q1 (Tables 1 to 6). References are placeholders [n].
 
 **Model Introduction (~300 words, three paragraphs)**
 1. *Known.* Intravenous fluids are a cornerstone of early sepsis treatment, but fluid given beyond the resuscitation phase accumulates. A positive cumulative fluid balance has been associated with higher mortality in several observational studies, including a large propensity-matched cohort in which a positive balance on ICU day 2 was associated with higher 28-day mortality (HR 2.13) [Paper 2].
@@ -93,14 +93,6 @@ These models are for the Introduction, Discussion and Abstract taught in 8.1. Pa
 **Methods:** Multicentre prospective cohort (simulated teaching data) of 620 adults with sepsis in four ICUs, 2023–2024. Exposure: positive cumulative fluid balance by ICU day 3. Outcome: 28-day mortality. Logistic and Cox regression adjusted for age, SOFA, lactate, vasopressors, mechanical ventilation and chronic kidney disease. Multiple imputation for missing lactate.
 **Results:** Of 618 patients analysed, 373 (60.4%) had a positive balance. 134/373 (35.9%) vs 45/245 (18.4%) died. The crude OR was 2.49 (95% CI 1.70 to 3.70) and the adjusted OR 1.62 (95% CI 1.02 to 2.59). With imputation it was 1.70 (1.09 to 2.64). The adjusted HR was 1.46 (95% CI 1.00 to 2.13).
 **Conclusions:** A positive fluid balance by day 3 was modestly associated with 28-day mortality. Most of the crude association reflected illness severity. A randomised trial is needed before fluid strategies are changed.
-
-*Instructor note: Discussion points for Q2 to Q5 (from each pack)*
-| Question | Answer sentence (pack table) | Key limitation |
-|---|---|---|
-| Q2 AKI | Adjusted OR 1.27 per 10 ml/kg (95% CI 1.16 to 1.40) (Q2 pack Table 4) | Reverse causation: oliguric AKI causes fluid accumulation |
-| Q3 VFD | Adjusted −0.61 days per 10 ml/kg (95% CI −1.00 to −0.21) (Q3 pack Table 3) | VFD combines death and ventilation. Skewed outcome |
-| Q4 Lactate | Adjusted OR per mmol/L 1.39 (CC, n = 527) vs 1.45 (MI, n = 620) (Q4 pack Table 4) | Missing not at random cannot be excluded. MAR is plausible (missing in less sick patients) |
-| Q5 ICU stay | Adjusted ratio of geometric means 1.24 (95% CI 1.10 to 1.39), survivors, n = 366 (Q5 pack Table 3) | Survivors only (conditioning on survival). Skewed outcome |
 
 
 * * *
@@ -140,14 +132,12 @@ These models are for the Introduction, Discussion and Abstract taught in 8.1. Pa
 | R1.3 | "Thank you for spotting this. 212 patients were included and 4 were excluded from the adjusted model because of missing lactate. The flow diagram and text now show 212 included and 208 analysed, with reasons." | Fig. 1, Results p.x |
 | R2.1 | (polite rebuttal) "We agree 1-year mortality is important. Our protocol, approved by the ethics committee, followed patients to day 28 only, so these data were not collected. We now mention this as a limitation and suggest it for future studies." | Limitations p.x |
 
-*Instructor note: marking points.* Every comment is answered. Thanks are given without grovelling. Every change has a concrete location. No new data are invented. Any disagreement has a reason (protocol, ethics approval).
-
 
 * * *
 
 ## Part D: Be the reviewer (answer grid)
 
-In class, Paper 1 needs questions 4, 5, 7, 8 and 9, and Paper 2 needs questions 4, 5, 8 and 9. The other rows are the homework answers. Accept "Can't tell" when the reason is good. Page numbers are the journal's own.
+In class, Paper 1 needs questions 4, 5, 7, 8 and 9, and Paper 2 needs questions 4, 5, 8 and 9. The other rows are the homework answers. "Can't tell" is fine when the reason is good. Page numbers are the journal's own.
 
 ### Paper 1: Boulet 2024 (randomised pilot trial)
 | # | Question | Answer | Page | Note (one line) |
