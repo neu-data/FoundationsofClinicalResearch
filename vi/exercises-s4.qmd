@@ -63,7 +63,7 @@ Phần C và E còn có **thực hành thêm** (tự học) cho sau buổi.
 
 ## Phần C: Hai phép tính bảng 2x2
 
-**Nhiệm vụ.** Tự làm cả hai phép tính. Với mỗi phép tính, điền bảng 2x2, trả lời các câu hỏi và viết kết quả bằng **một câu** mà một đồng nghiệp chưa học nghiên cứu cũng hiểu. Chuẩn bị chia sẻ câu trả lời khi giảng viên mời.
+**Nhiệm vụ.** Tự làm cả hai phép tính. Với mỗi phép tính, điền bảng 2x2, trả lời các câu hỏi và viết kết quả bằng **một câu** mà một đồng nghiệp chưa học nghiên cứu cũng hiểu.
 
 - Vẽ bảng theo cách này: phơi nhiễm (hoặc điều trị) theo **hàng**, nhóm phơi nhiễm hoặc được điều trị ở trên. Kết cục theo **cột**, "có kết cục" ở bên trái.
 - Làm tròn đến hai chữ số thập phân.
@@ -151,7 +151,7 @@ PPV = ______  NPV = ______
 
 ## Phần E: Đọc biểu đồ rừng và chọn công cụ đánh giá nguy cơ sai lệch
 
-**Nhiệm vụ.** Tự làm. Trả lời câu 1 đến 3 về biểu đồ rừng. Nếu còn thời gian, chọn công cụ đánh giá nguy cơ sai lệch cho nghiên cứu a đến c. Chuẩn bị chia sẻ câu trả lời khi giảng viên mời. Đây là biểu đồ trong phần 4.3: sáu thử nghiệm giả định về hạn chế dịch so với thường quy, kết cục tử vong, gộp theo mô hình ảnh hưởng cố định.
+**Nhiệm vụ.** Tự làm. Trả lời câu 1 đến 3 về biểu đồ rừng. Nếu còn thời gian, chọn công cụ đánh giá nguy cơ sai lệch cho nghiên cứu a đến c. Đây là biểu đồ trong phần 4.3: sáu thử nghiệm giả định về hạn chế dịch so với thường quy, kết cục tử vong, gộp theo mô hình ảnh hưởng cố định.
 
 ![Biểu đồ rừng của sáu thử nghiệm giả định](images/practicals/sat2/forest_reading.png)
 
