@@ -1,5 +1,5 @@
 ---
-title: "Session 7 · Protect & write: ethics, integrity and the Results section"
+title: "Session 7 · Ethics, integrity and the Results section"
 subtitle: "Foundations of Clinical Research: From Clinical Question to Publication"
 author: "Vương Mỹ Lượng & Bernard Osang'ir"
 institute: "Neudata Consulting Ltd"
@@ -12,7 +12,7 @@ format:
     include-in-header: access-gate.html
 ---
 
-# Session 7 · Protect & write: ethics, integrity and the Results section
+# Session 7 · Ethics, integrity and the Results section
 
 ## Week 7 · Saturday, 19:30-22:30 (online)
 
@@ -1183,7 +1183,7 @@ Write the Results section of your own question
 :::
 
 ::: {.neu-sub}
-45 minutes on your question (Q1 to Q5), from your own results pack. Finish at home
+45 minutes on your question (Q1 to Q5), from your own results pack, written straight into the Results section of the manuscript template. Finish at home
 :::
 ::::
 
@@ -1195,6 +1195,8 @@ Everyone works on their own question (Q1 to Q5) for the whole 45 minutes. The mo
 Part 1 (25 min): participants, Table 1 and the main results. Part 2 (20 min): the other analyses and a number check.
 
 Instructions: s7\_exercises Part C. Model text: s7\_solutions Part C (steer with it, do not paste it).
+
+Where they write: the Results section of Manuscript\_Template\_IMRaD.docx. Part 1 fills 'Participants' and 'Main results', part 2 fills 'Other analyses'. In Session 8 they check and complete the same file.
 :::
 
 ## Manuscript workshop 1, part 1: participants, Table 1 and main results
@@ -1206,9 +1208,9 @@ INDIVIDUAL TASK · 25 min
 :::: {.columns}
 ::: {.column width="60%"}
 ::: {.neu-activity-steps style="--c:#0B376C"}
-- Open your own results pack (Q1 to Q5) and the manuscript template
-- STROBE 13 and 14: participants and flow, then Table 1 in one or two sentences
-- STROBE 15 and 16: deaths or events per group, then crude and adjusted estimates with 95% CIs
+- Open your results pack (Q1 to Q5) and Manuscript\_Template\_IMRaD.docx at its Results section
+- Under 'Participants': flow and Table 1 in one or two sentences (STROBE 13 and 14)
+- Under 'Main results': events per group, then crude and adjusted estimates with 95% CIs (STROBE 15 and 16)
 - Model: the Q1 worked examples from 7.3. Every number from your own pack
 :::
 :::
@@ -1248,9 +1250,9 @@ INDIVIDUAL TASK · 20 min
 :::: {.columns}
 ::: {.column width="60%"}
 ::: {.neu-activity-steps style="--c:#0B376C"}
-- STROBE 17: the other analyses in your pack (sensitivity, imputation or subgroup)
+- Same file: under 'Other analyses', the other analyses in your pack (sensitivity, imputation or subgroup, STROBE 17)
 - Check every number in your text against your pack, and against your tables
-- Note what is left to finish at home: every table and figure in your pack
+- Note what is left to finish at home: every table and figure in your pack, after the Results text
 :::
 :::
 ::: {.column width="40%"}

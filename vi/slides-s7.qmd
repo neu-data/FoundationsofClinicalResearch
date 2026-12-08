@@ -1,5 +1,5 @@
 ---
-title: "Buổi 7 · Bảo vệ & viết: đạo đức, liêm chính và phần Kết quả"
+title: "Buổi 7 · Đạo đức, liêm chính và phần Kết quả"
 subtitle: "Nền tảng Nghiên cứu Lâm sàng: Từ câu hỏi lâm sàng đến công bố"
 author: "Vương Mỹ Lượng & Bernard Osang'ir"
 institute: "Neudata Consulting Ltd"
@@ -12,7 +12,7 @@ format:
     include-in-header: access-gate.html
 ---
 
-# Buổi 7 · Bảo vệ & viết: đạo đức, liêm chính và phần Kết quả
+# Buổi 7 · Đạo đức, liêm chính và phần Kết quả
 
 ## Tuần 7 · Thứ Bảy, 19:30-22:30 (trực tuyến)
 
@@ -1183,7 +1183,7 @@ Viết phần Kết quả cho câu hỏi của chính bạn
 :::
 
 ::: {.neu-sub}
-45 phút cho câu hỏi của bạn (Q1 đến Q5), từ gói kết quả của bạn. Hoàn thành ở nhà
+45 phút cho câu hỏi của bạn (Q1 đến Q5), từ gói kết quả của bạn, viết thẳng vào phần Kết quả của mẫu bản thảo. Hoàn thành ở nhà
 :::
 ::::
 
@@ -1195,6 +1195,8 @@ Mỗi người làm câu hỏi của mình (Q1 đến Q5) trong trọn 45 phút.
 Phần 1 (25 phút): đối tượng, Bảng 1 và kết quả chính. Phần 2 (20 phút): các phân tích khác và kiểm tra con số.
 
 Hướng dẫn: s7\_exercises\_VN Phần C. Văn bản mẫu: s7\_solutions\_VN Phần C (dùng để định hướng, không dán vào).
+
+Viết ở đâu: phần Kết quả của Manuscript\_Template\_IMRaD\_VN.docx. Phần 1 điền mục 'Đối tượng' và 'Kết quả chính', phần 2 điền mục 'Các phân tích khác'. Ở Buổi 8, học viên kiểm tra và hoàn thiện chính tệp này.
 :::
 
 ## Thực hành bản thảo 1, phần 1: đối tượng, Bảng 1 và kết quả chính
@@ -1206,9 +1208,9 @@ BÀI TẬP CÁ NHÂN · 25 phút
 :::: {.columns}
 ::: {.column width="60%"}
 ::: {.neu-activity-steps style="--c:#0B376C"}
-- Mở gói kết quả của chính bạn (Q1 đến Q5) và mẫu bản thảo
-- STROBE 13 và 14: đối tượng và lưu đồ, rồi Bảng 1 trong một hai câu
-- STROBE 15 và 16: số tử vong hoặc biến cố mỗi nhóm, rồi ước lượng thô và hiệu chỉnh kèm khoảng tin cậy 95%
+- Mở gói kết quả của bạn (Q1 đến Q5) và Manuscript\_Template\_IMRaD\_VN.docx ở phần Kết quả
+- Mục 'Đối tượng': lưu đồ và Bảng 1 trong một hai câu (STROBE 13 và 14)
+- Mục 'Kết quả chính': số biến cố mỗi nhóm, rồi ước lượng thô và hiệu chỉnh kèm khoảng tin cậy 95% (STROBE 15 và 16)
 - Mẫu: các ví dụ mẫu Q1 ở phần 7.3. Mọi con số lấy từ gói của bạn
 :::
 :::
@@ -1248,9 +1250,9 @@ BÀI TẬP CÁ NHÂN · 20 phút
 :::: {.columns}
 ::: {.column width="60%"}
 ::: {.neu-activity-steps style="--c:#0B376C"}
-- STROBE 17: các phân tích khác trong gói của bạn (độ nhạy, quy gán hoặc phân nhóm)
+- Cùng tệp đó: mục 'Các phân tích khác', các phân tích khác trong gói của bạn (độ nhạy, quy gán hoặc phân nhóm, STROBE 17)
 - Đối chiếu mọi con số trong bài với gói kết quả, và với các bảng của bạn
-- Ghi lại những gì cần hoàn thành ở nhà: mọi bảng và hình trong gói của bạn
+- Ghi lại những gì cần hoàn thành ở nhà: mọi bảng và hình trong gói của bạn, đặt sau phần chữ của Kết quả
 :::
 :::
 ::: {.column width="40%"}

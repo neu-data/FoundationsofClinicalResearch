@@ -41,10 +41,10 @@ Numbers in Part B are from the results pack of each question (`FLUID-ICU/results
 | Item | Model answer |
 |---|---|
 | My PICO | P: adults with septic shock in our ICU. E: positive cumulative fluid balance by day 3. C: negative or zero balance. O: 28-day mortality |
-| Working title | "Cohort study of positive vs negative fluid balance in septic shock: association with 28-day mortality" |
-| Word count | 15 |
+| Working title | "Positive vs negative fluid balance by day 3 and 28-day mortality in septic shock: a cohort study" |
+| Word count | 16 |
 | Design named? | ☑ (cohort study) |
-| Calibrated verb? | ☑ ("association with", as the design is observational) |
+| Calibrated verb? | ☑ ("and", no causal verb, as the design is observational) |
 
 
 * * *
