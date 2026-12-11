@@ -21,7 +21,7 @@ Số liệu trong Phần B lấy từ gói kết quả của từng câu hỏi (
 |---|---|---|
 | a | "Ước lượng điểm nghiêng về chiến lược hạn chế dịch, nhưng khoảng tin cậy 95% rộng (−15.2 đến 41.6 ml/kg) và có chứa giá trị không khác biệt. Cần một thử nghiệm lớn hơn để phát hiện một tác động nhỏ hơn." | p = 0.42 không phải là xu hướng. Báo cáo ước lượng và độ không chắc chắn của nó (chú giải #41). |
 | b | "Cân bằng dịch dương trong ngày ICU đầu tiên không liên quan với tử vong 28 ngày (HR 1.17, khoảng tin cậy 95% 0.85 đến 1.60)." | "Impact" (tác động) hàm ý nhân quả. Nghiên cứu thuần tập chỉ cho thấy mối liên quan (#27). |
-| c | "Positive cumulative fluid balance during the first three ICU days and 28-day mortality in sepsis: a propensity score-matched cohort study" (Cân bằng dịch tích lũy dương trong ba ngày ICU đầu tiên và tử vong 28 ngày trong sepsis: nghiên cứu thuần tập ghép cặp theo điểm xu hướng) | Tiêu đề phải tương xứng với thiết kế quan sát (#1). |
+| c | "Positive cumulative fluid balance during the first three days of intensive care and 28-day mortality in sepsis: a propensity score-matched cohort study" (Cân bằng dịch tích lũy dương trong ba ngày ICU đầu tiên và tử vong 28 ngày trong sepsis: nghiên cứu thuần tập ghép cặp theo điểm xu hướng) | Tiêu đề phải tương xứng với thiết kế quan sát (#1). |
 | d | "Theo hiểu biết của chúng tôi, đây là một trong những mức cân bằng dịch ngày 5 thấp nhất được báo cáo trong các thử nghiệm về sốc nhiễm khuẩn [tài liệu tham khảo]", hoặc bỏ câu này. | So sánh bậc nhất cần có từ rào đón và trích dẫn (#40). |
 
 ### A2. Leo bậc thang động từ
@@ -72,7 +72,7 @@ Số liệu trong Phần B lấy từ gói kết quả của từng câu hỏi (
 | Q2 | "Cumulative fluid balance by day 3 and acute kidney injury in sepsis: a multicentre cohort study" (Cân bằng dịch tích lũy đến ngày 3 và tổn thương thận cấp trong sepsis: nghiên cứu thuần tập đa trung tâm) | 16 |
 | Q3 | "Cumulative fluid balance and ventilator-free days in sepsis: a multicentre cohort study" (Cân bằng dịch tích lũy và số ngày không thở máy trong sepsis: nghiên cứu thuần tập đa trung tâm) | 12 |
 | Q4 | "Admission lactate and 28-day mortality in sepsis: complete-case and imputed analyses of a multicentre cohort" (Lactat lúc nhập ICU và tử vong 28 ngày trong sepsis: phân tích trường hợp đầy đủ và quy gán trong một nghiên cứu thuần tập đa trung tâm) | 15 |
-| Q5 | "Fluid balance and ICU length of stay in sepsis survivors: a multicentre cohort study" (Cân bằng dịch và thời gian nằm ICU ở người bệnh sepsis sống sót: nghiên cứu thuần tập đa trung tâm) | 14 |
+| Q5 | "Fluid balance and length of intensive care stay in sepsis survivors: a multicentre cohort study" (Cân bằng dịch và thời gian nằm hồi sức tích cực ở người bệnh sepsis sống sót: nghiên cứu thuần tập đa trung tâm) | 15 |
 
 Mỗi tên bài đều nêu thiết kế và không dùng động từ nhân quả. Mọi tên bài đạt bước kiểm tra thứ năm đều được.
 

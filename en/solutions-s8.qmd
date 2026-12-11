@@ -20,7 +20,7 @@ Numbers in Part B are from the results pack of each question (`FLUID-ICU/results
 |---|---|---|
 | a | "The point estimate favoured the restrictive strategy, but the 95% CI was wide (−15.2 to 41.6 ml/kg) and included no difference. A larger trial would be needed to detect a smaller effect." | p = 0.42 is not a trend. Report the estimate and its uncertainty (annotation #41). |
 | b | "A positive fluid balance on the first ICU day was not associated with 28-day mortality (HR 1.17, 95% CI 0.85 to 1.60)." | "Impact" is causal. The cohort shows association only (#27). |
-| c | "Positive cumulative fluid balance during the first three ICU days and 28-day mortality in sepsis: a propensity score-matched cohort study" | Title must match the observational design (#1). |
+| c | "Positive cumulative fluid balance during the first three days of intensive care and 28-day mortality in sepsis: a propensity score-matched cohort study" | Title must match the observational design (#1). |
 | d | "To our knowledge, this is among the lowest day-5 fluid balances reported in septic shock trials [refs]", or delete the sentence. | Superlatives need protection and a citation (#40). |
 
 ### A2. Climb the verb ladder
@@ -68,7 +68,7 @@ Answers depend on the question each participant chose. Numbers are from that que
 | Q2 | "Cumulative fluid balance by day 3 and acute kidney injury in sepsis: a multicentre cohort study" | 16 |
 | Q3 | "Cumulative fluid balance and ventilator-free days in sepsis: a multicentre cohort study" | 12 |
 | Q4 | "Admission lactate and 28-day mortality in sepsis: complete-case and imputed analyses of a multicentre cohort" | 15 |
-| Q5 | "Fluid balance and ICU length of stay in sepsis survivors: a multicentre cohort study" | 14 |
+| Q5 | "Fluid balance and length of intensive care stay in sepsis survivors: a multicentre cohort study" | 15 |
 
 Each title names the design and uses no causal verb. Any title that passes the fifth check is fine.
 
